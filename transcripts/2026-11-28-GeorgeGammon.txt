@@ -1,0 +1,607 @@
+Hello fellow Robo Capitals. Hope you're
+well. Unusual time Saturday morning for
+a live stream, but I felt as though I
+should do one immediately because I just
+found out we had another bank fail. Of
+course, they didn't announce it
+yesterday. They waited till the market
+closed yesterday and then they went
+ahead and made the announcement for
+obvious reasons. So, let's go into which
+bank failed and why they failed. And I
+think what you'll find very very very
+interesting, if not uh
+well, I was going to say uh surprising,
+but I I don't think it's surprising at
+all when you find out when you find out
+what was on their balance sheet and why
+they ended up going bust. But I think
+what is surprising is how we can connect
+the dots and determine if we're likely
+going to see more cockroaches or if this
+is just a oneoff event. And if even if
+we don't see more cockroaches, what does
+this do to liquidity? And why is that so
+important in the financial system? Those
+are the questions we really need to ask
+in this video. So, first and foremost,
+let me go ahead and do a screen share.
+As you guys can see, I was just about
+ready to go to the gym. So, I was not
+ready to do a live stream at all. But,
+uh, let's go do the screen share.
+There we go. And first we're going to go
+over to Bloomberg. And then what I did
+is I went over to
+ChatGpt and I had chat GP dig and scour
+the internet for some details so we can
+go ahead and connect those dots like I
+was saying at the beginning of the
+video. So first and foremost, here's the
+broad strokes.
+United Fidelity shut in biggest US bank
+failure in two years. And this came out
+at 1:24 a.m.
+Okay.
+I don't know what time zone that is, but
+assuming they adjust that to your own
+time zone. So, US federal regulators
+closed down the Indiana based United
+Fidelity Bank on Friday after finding
+the lender was likely unable to pay its
+obligations.
+The FDIC said first citizens, which is
+kind of weird because I used to bank
+with them in Kansas City, agreed to
+assume all of United Fidelity's deposits
+and assets. The closure of United
+Fidelity is the country's largest bank
+failure in two years. The FDIC estimated
+it will cost them 1.83 billion, but
+their assets, the banks, I believe, were
+right around 5 to 6 billion. So in the
+grand scheme of things, is that a huge
+bank? No. But what matters,
+I think even more,
+is where there's smoke, there's fire.
+And it's not just about the bank going
+bust, but why did they go bust and what
+was on their balance sheet that led to
+this?
+So they just give us some generic
+details here and I don't know if it's
+even worth going through this article
+which was very short. Um they talk about
+Republic first bank failure of 2024. I
+think that was the the last kind of big
+bank or bigger sized regional bank to
+fail while they're referencing it. And
+here they just go over a quote from the
+FDIC which I don't think is really
+concerning. So now let's go over to
+ChatGpt
+which uh got into some the important
+details.
+So here you go. United Fidelity's
+biggest problem was
+apartment lending.
+Now, if you guys haven't been following
+Kenny Maroyy's YouTube channel, you
+should. So, Kenny Mroy is a very, very
+good friend of mine. And if you don't
+know who he is, he is Robert Kiyosaki's
+kind of real estate guy. And
+he has been doing multif family since
+the late 80s, if I'm not mistaken. and
+he has seen multiple cycles over and
+over and over again. I mean Kenny is an
+OG. He is absolutely legit in this space
+and currently I think he has maybe two
+billion the B maybe even more now under
+management and he has I believe over
+10,000 doors or 10,000 apartment units
+under his management. So if there's
+anybody that knows this space it's going
+to be Kenny Maroy. And what he's been
+telling me is this space, and what's odd
+is no one's even talking about the
+mainstream media, but he says in the
+multif family space, he said it's worse
+now than it was during the GFC.
+That's a big statement. Very, very big
+statement. And Kenny is in there buying
+like he did in the aftermath of the GFC.
+And he's getting deals at like 40 cents
+on the dollar. So why what what
+happened? Well, what happened is all of
+these multif family guys and gals went
+out and were building everything during
+2021 and 2022 when rents were increasing
+at 10, 15, 20% per year due to
+everything that happened back then. And
+so what they did is they built expecting
+that rent growth would just continue at
+15% a year. It's just like the built the
+bulip effect.
+It's just like the bullip effect that we
+talk about on this channel constantly
+where these investors just assume that
+all this demand is sustainable and they
+don't think about it. Wait, wait a
+minute. This demand is simply coming
+from just these massive distortions
+that were created by the government.
+And therefore, you can't factor in 15%
+per year rent growth indefinitely into
+the future. And if that's what your
+project needs to actually survive and be
+profitable, then you're done. Yeah. At
+some point in time, you're done. Not a
+matter of if, only a matter of when. So
+these guys were building at
+all of these per square foot metrics
+that didn't make economic sense.
+I mean,
+I laugh when I say that because that
+could apply to, I don't know, pretty
+much every single business in the S&P
+500 right now.
+At least the big ones in the AI space.
+They're doing all these things and they
+don't have an economic model. But let's
+keep going. Let's focus on this bank.
+So, as uh so the bottom line there is if
+they can't sell to Kenny at 40 cents on
+the dollar, uh they've got to just send
+it back to the bank and then the bank
+sends sells to Kenny at 40 cents on the
+dollar. The problem is they might have
+lent 60 cents. They might have lent.7
+cents where in the case of United
+Fidelity, this blows a hole in their
+balance sheet and they're not able to
+survive. Like every single time I talk
+to Kenny and I ask him about what's
+going on in the multif family space, you
+know, it's he's excited because he's
+getting deals over the lifetime, but as
+far as the overall industry, he's like,
+"Dude, it's a complete bloodbath. It's
+an absolute bloodbath like I have never
+seen." I'm like, "Well, who's holding
+the bag on this?" And he's like, "The
+pension funds and the banks."
+Here you go.
+September 30th, uh, 2026, the bank had
+2.72 billion in multif family mortgages,
+about 89% of the entire loan book.
+And you know, another
+perfect analogy is what's happening
+right now with Nvidia,
+right? Or what's happening right now
+with the entire economy, what's
+happening right now with the entire
+stock market. So, United Fidelity put
+all of their eggs in the multif family
+basket.
+That didn't work out too well, did it?
+So, what are we doing right now? We're
+putting all of our eggs into the AI
+capex bubble. That's what we're doing.
+And we've got literally everything
+riding on it. And if you watched my
+video the other day, the whiteboard
+video, I believe it. It's it's not even
+it's not even the AI capex bubble now
+because you could distill that down
+further and that's just Nvidia and
+Nvidia is just Jensen.
+So, United Fidelity went bust because
+they were concentrated in multif family.
+Well, our whole entire economy, our
+whole entire stock market is
+concentrated in just one dude.
+and assuming that dude is going to
+continue being the central bank. In
+other words, circulating money and
+credit to this ecosystem. So, even if he
+pulls back a little bit,
+the game of musical chairs is over just
+like it is for United Fidelity.
+All right, let's keep going here. Why
+did it fail? Well, you guys don't need
+me to answer that question. The credit
+deterioration reported in a single
+quarter in a single quarter was
+extraordinary. Exactly what Kenny's been
+telling me. At June 30th, just 049% of
+United Fidelity's total loans were
+non-performing.
+I did not read this, guys.
+Whoa, whoa, whoa, whoa, whoa, whoa,
+whoa, whoa, whoa.
+I can't be reading this right.
+Are you Can you guys see this on the
+screen?
+It's almost like my eyes are like I
+can't even believe my own eyes.
+This can't be right.
+I've got to fact check this after the
+video because if this is true then
+what this tells you if this has I mean
+this is the United Fidelity is a
+complete sideshow.
+What this tells you is how quickly
+uh any bank
+or I don't know private equity fund,
+Black Rockck, Blackstone,
+how quickly things can change
+in just one quarter.
+Let's back up here just in case you guys
+can't see this or maybe you're listening
+to this on on a podcast in the future.
+Let me back up here.
+June 30th,
+United Fidelity reported their non their
+total non-performing loans
+was
+49%.
+49%.
+So not even a half of 1%.
+By September 30,
+that figure was 70.63%.
+70. You you go from less than 0.5
+to 70%
+in one quarter.
+I I can't I can't believe that.
+And again, if it can happen this quickly
+to United Fidelity,
+you have to ask the question, what other
+regional banks are exposed to this toxic
+sludge?
+And oh, by the way, are private credit
+funds exposed to this toxic sludge?
+Answer, yes.
+That would be Blackstone. That would be
+Black Rockck. They all have exposure to
+multif family.
+Whoa. Let's keep going.
+There were already substantial losses.
+You don't say. Jeeez.
+And another thing I want to point out,
+guys, that I subscribed to Michael Bur's
+Substack, and he uh obviously subscribes
+to some other Substacks. He
+recommended an article which I'm right
+in the middle of reading which is
+absolutely fantastic. Fantastic. And I'm
+going to do a video on it next week. I
+might even do a whiteboard on it. It's
+so good.
+And what this individual points out is
+during the GFC
+it wasn't just about mortgages. What
+happened is you had liquidity, the
+circulation of money and credit freeze
+in repo.
+It goes back to the plumbing. So, what
+happens is, let's just say that you're a
+bank and you're funding your
+your your lending with overnight repo.
+Okay, that's fine and dandy until the
+repo market cuts you off
+and the repo market cuts you off because
+now all of a sudden they don't trust
+your garbage collateral which for
+obvious reasons
+and then what do you do? Because you
+were dependent on the repo market for
+your funding. So if your funding is no
+moss then you have one option and that's
+to sell assets.
+And if your funding gets cut off, then
+by definition, your assets are garbage
+and you're going to have to fire them at
+pennies on the dollar. You're done.
+You're bust.
+You see? So it it it this is why these
+things can happen so quickly because
+it's not about the size of your balance
+sheet. It's not about this is just a
+regional bank. No, no, no. It's about
+repo. It's about the plumbing.
+And once liquidity freezes up in repo,
+because you have massive
+amounts of collateral or what was being
+used as collateral go from AAA or
+perceived as AAA down to triple C.
+We don't want that. We don't want that
+collateral anymore.
+And if we don't and if you don't have
+any of the collateral, we want bye-bye.
+you're bust.
+That's why I always look at these things
+through the lens of perceived
+counterparty risk where most people just
+look at this and say, "Oh, this is a big
+nothing burger. It was just a $6 billion
+bank." No, no, no, no, no, no, no, no.
+That that's the wrong way to look at
+this. You have to pretend that you are a
+counterparty in repo and that you are
+lending to all these regional banks and
+you see this story in the headlines.
+Well, what are you going to do next
+week? You're going to tighten your
+lending standards to the regional banks,
+aren't you?
+And then that compounds
+and let's say you tighten your lending
+standards, which makes more banks fail
+or even deteriorates their their uh
+collateral. They might not even fail.
+It's just they need more collateral or
+the collateral that they have is
+perceived as lesser quality than it was
+last week. And then that leads to
+failures. And then that leads to more
+counterparty risk within the plumbing
+doom loop.
+Oh, here we go. And I didn't even see
+this. Funding was also under pressure.
+Well,
+there you go. Through September, the
+bank incurred 151 million of interest
+expense while earning only 127 in
+interest income.
+So basically, I mean, I I'm just trying
+to think out loud here, but if you go to
+repo account, most people look at the
+repo rate and they think that every
+single transaction occurred at that
+rate. That's not what happens. Repo is
+an average
+of the the transactions. So you could
+have some transactions that settle at
+8%.
+And you could have some transactions
+that settle at 3%. Now, I'm I'm going to
+extremes there, but it it's if the repo
+rate is four, that doesn't tell you that
+much.
+So, I'm guessing if they're funding in
+repo, which I don't know where they
+were, but if they if they were, which
+would make sense, then the repo market
+was saying, "You need more collateral.
+I'm going to charge you a higher
+interest rate because you're a higher
+risk." And then this higher interest
+rate leads to them effectively being
+insolvent along with many many other
+things.
+So they say there are already 23 million
+underwater.
+It also had a billion in broker
+deposits.
+The OCC's closure notice identifies the
+immediate funding concerned. It gives no
+withdrawal figure. Okay, got it. That's
+fine. The balance sheet, 6 billion in
+assets
+that are worth a h 100red million. Jeez.
+The important distinction is that both
+lent against real estate and invested
+directly and indirectly in real estate
+ventures.
+Got all your eggs in one basket.
+This is a perfect metaphor for the US
+economy. Perfect metaphor. We've got all
+of our eggs in the Jensen Wong basket.
+One guy.
+So, here they go over some of the
+details of the balance sheet. I don't
+think that's too important. What did the
+bank specialize in? Well, that's pretty
+obvious. It specialized in shitty loans.
+Pardon my French.
+Yeah, it's specialized in toxic sludge
+more specifically
+or also known as affordable multifamily
+housing.
+Jeez. Now, here is something that is
+also I think really important.
+So, ironically, ironically,
+this bank
+bailed out or absorbed other banks that
+had gone bust in the past and had to
+take all the toxic sludge from their
+balance sheet and put it onto theirs
+because they thought they were getting a
+good deal. What they didn't realize is
+they're just getting more and more and
+more concentrated and they're just
+creating a ticking time bomb. there's
+increasing the size of the powder keg.
+So, you got to wonder about First
+Citizen because they're the ones that
+took over whatever this name was. United
+Fidelity.
+You see it? And this is another reason
+why it's it's cockroaches, man. It's
+cockroaches.
+It when you see one, it it ain't just
+one. It's just telling you there's a
+much much bigger problem.
+Now they're talking about Pedcore. What
+is this? The ownership structure helps
+explain the balance sheet. Pedor
+financial control the bank through two
+intermediate holding companies. The bank
+itself owned Pedcore Homes, a real
+estate development and management
+subsidiary.
+Oh jeez.
+Wow.
+Unbelievable.
+but yet very very believable and not
+surprising. Right?
+So the the big takeaway here guys is
+this is not just about a bank.
+This is a cautionary tale
+about how quickly
+financial assets
+can go from 100 cents on the dollar to 1
+cent on the dollar.
+how a bank's balance sheet or their loan
+book can go from a point
+what was it.43%
+default rate to a 70% default rate in
+three months. Three months.
+So, if you're sitting there and you're
+an investor and you're listening to
+Black Rockck or you're listening to
+Blackstone and they're like, "Oh,
+nothing to see here. Our our default
+rate is is under 1%." Well, that's great
+because in a month it can go to 50%.
+70%. Maybe even more.
+I mean, it just shows you that it's all
+bugazis.
+These are all just numbers that they're
+just plucking out of the sky. They don't
+mean anything. What means something is
+when rubber meets the road and they
+actually have to sell one of those
+assets that they're telling you is worth
+100 cents on the dollar. That's when
+rubber meets the road. And that goes
+back to the financial plumbing and
+liquidity.
+Because what you have to realize is the
+the asset side of their balance sheet
+is effectively
+uh being funded in repo overnight
+lending.
+And so their entire financial system
+that we have is dependent on overnight
+lending. That's really the bottom line
+here.
+And so if you throw a monkey wrench into
+that overnight funding
+because not just because of a GFC or
+anything like that, but because
+collateral goes from good to bad,
+then you the whole thing falls apart.
+You have to have the circulation of
+money and credit, guys. Most they people
+just don't get their head around that.
+They just think, "Oh, it's a $6 billion
+bank. Who cares? No. How does this
+impact the perceived counterparty
+risk?
+Because if it increases it, then by
+definition, I don't care what the stupid
+Fed is doing with their balance sheet
+and QT and QE.
+If perceived counterparty risk goes up,
+liquidity goes down.
+And if liquidity goes down, then the the
+need for collateral increases. You see,
+it's proyclical.
+And this is why these things can turn
+into a crisis just boom immediately. And
+everyone sits back, well, nobody saw
+that one. Nobody could have seen that
+one coming.
+You easily could have seen it coming.
+It's just you're not paying attention to
+the right stuff.
+All right? And I think the other big
+takeaway here is remember this is a
+metaphor for the entire US economy.
+How why did they fail? Why did they get
+into so much trouble? Because they had
+all their assets or they had all their
+eggs in one basket.
+And I would argue that they weren't even
+close to as concentrated as the US
+economy is
+because at least they had multiple
+loans. It was in the exact same space,
+but at least they had multiple loans.
+The US economy doesn't even have
+multiple loans. It's got one bet.
+One bet and one bet only. And that's
+Jensen.
+that bet doesn't pay off
+and it's game over, my friends. Game
+over. That's probably the biggest
+takeaway from this video. Now, guys, I
+mentioned yesterday that I just released
+a brand new product that we're really,
+really excited about because so many
+people tell me on these videos, they
+say, "George, I get what you're saying.
+It makes sense, but what do I do about
+it?
+How do I protect myself? How do I
+protect my my financial future?" And the
+answer is, you got to have tools.
+You got to have a a a a compass, if you
+will, something that shows you kind of
+like a north star. Um because people who
+don't educate themselves, people who
+don't have an edge, people that don't
+have the resources and the tools needed
+to survive are going to get absolutely
+decimated. Are going to get absolutely
+decimated
+by this bubble because it's not a matter
+of if it's just a matter of when. Just
+like United Fidelity, it wasn't a matter
+of if they were going to fail
+for anyone who's paying attention. It
+was just a matter of when.
+So, we created this product that I'm
+really excited about. It's called Rebel
+Capitalist Premium. Uh there's a link in
+the description. You can just go to
+georgegammon.compremium
+and it's it's two research reports a
+month. You got a watch list. I've got
+signals in there for gold, Bitcoin, the
+S&P 500. I just added the NASDAQ to keep
+it really, really basic and something
+that everyone can easily use, no matter
+if you're a pro or a beginner. We've got
+an AI tool in there that was trained on
+all my favorite investing books. And
+then we give you access to a virtual
+conference that I'm doing next year.
+It's a It's an incredible incredible
+value, especially during these times
+when you need tools to really guide you
+through this insanity.
+So, check it out at
+georgegam.com/premium.
+And on that bombshell, guys, enjoy the
+rest of your weekend. We're definitely
+going to have to see how this plays out
+next week and in the months to come
+because my guess is this is not the last
+you are going to hear about problems
+with regional banks and maybe bigger
+banks and maybe the financial system and
+maybe the financial plumbing because
+there is so much exposure to the multif
+family space, the private credit toxic
+sludge, the AI capex spend toxic sludge
+and the list goes on and on and on and
+on.
+So stay tuned to the George Gam channel
+and the Rebel Capitalist channel. As
+always, make sure you're standing for
+freedom, liberty, free market
+capitalism, guys. See you in the next
+video.
