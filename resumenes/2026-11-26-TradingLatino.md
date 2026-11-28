@@ -52,3 +52,5 @@
 **Contraste con otros canales:** La Pizarra de Andrés ([[2026-11-26-LaPizarraDeAndres]]) da Nvidia en **165 $** el mismo día. José Luis Cava ([[2026-11-26-JoseLuisCava]]) espera un rebote en bolsa si la Fed rectifica, mientras que Merino ya deja flechas alcistas en los índices sin hablar de la Fed.
 
 **Nota cruzada (posterior):** los clips [[2026-11-27-TradingLatino]] (operar por porcentaje: "el 10% a 5x") y [[2026-11-27-TradingLatino-JdLCCLirL-o]] (cierre en 77.000 y "no perder es ganar") salen de este directo.
+
+**Nota cruzada posterior:** en el directo del 27 ([[2026-11-28-TradingLatino]]), Merino da por "aceptable" la flecha hacia 63.000 (máximo de 62.272-62.300) y la cambia a la baja, hacia 57.800 y 56.100. Dos pasajes de este directo se reemiten como clips el 28 ([[2026-11-28-TradingLatino-yZtdeqhsWSo]] y [[2026-11-28-TradingLatino-bWfixY5OLQc]]).
