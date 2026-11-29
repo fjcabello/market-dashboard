@@ -57,4 +57,4 @@
 
 **Contraste con otros canales:** Andrés ([[2026-11-17-LaPizarraDeAndres]]) coincide en que el oro "no está sirviendo de refugio", pero lo atribuye al rally previo y a las subidas de tipos, sin hablar de crisis de liquidez. Jaime Merino ([[2026-11-18-TradingLatino]]) espera un rebote del oro y después una caída por debajo de 3.500, y empezaría a comprar plata en 40. José Luis Cava ([[2026-11-18-JoseLuisCava]]) también espera una crisis seguida de inyecciones de liquidez, pero antes ve un rebote estacional.
 
-**Nota cruzada (posterior):** el clip [[2026-11-20-PeterSchiff]] recoge frases de este episodio ("una burbuja en todo", deuda de casi 41 billones, el tren al final del túnel), sin datos nuevos.
+**Nota cruzada (posterior):** el clip [[2026-11-20-PeterSchiff]] recoge frases de este episodio ("una burbuja en todo", deuda de casi 41 billones, el tren al final del túnel), sin datos nuevos. En el siguiente episodio largo ([[2026-11-28-PeterSchiff]]), el oro ha caído hasta un mínimo de ~3.450 y cierra la semana en 3.645,70. Schiff ve en la reversión de las mineras un posible suelo. Bitcoin sigue por debajo de 60.000.
