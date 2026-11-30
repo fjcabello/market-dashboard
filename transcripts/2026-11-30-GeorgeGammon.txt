@@ -1,0 +1,752 @@
+Hello, fellow Rebel Capitals. Hope
+you're well. We got another video today.
+I saw Michael Bur came out with a
+warning that I think everyone should be
+cognizant of. This should be on
+everybody's radar. And what's
+frightening is I don't think anybody is
+following this at all. I don't think
+anybody even knows about this. I don't
+think anybody has really thought this
+through.
+But I think it could be a huge black
+swan.
+And we got receipts. Let me show you
+exactly what I'm referring to. So, I
+follow Michael Bur, excuse me, on
+Twitter, which I think everyone should.
+And I actually subscribed to his
+Substack
+and he pointed out another Substack
+article that he found valuable,
+very in-depth, extremely in-depth, and
+it goes into credit spreads and it goes
+into especially credit default swaps,
+which is a big topic right now that you
+have to understand.
+And then he goes back and he does an
+analysis not only of 2007208
+but he also walks you through
+the delta the spread between where the
+ratings agencies
+sound familiar are pegging the credit
+risk for a lot of the hyperscalers a lot
+of the entities in the AI ecosystem and
+where their credit default swaps are
+actually trading
+And then what he does is he does an
+analysis on 2008 and says, "Hey, if your
+credit default swaps are trading here,
+then you ain't aa because the AAA the
+ratings agencies always lag. So we can't
+look at the ratings agencies. We got to
+look at what the market is telling us
+their rating should be or their rating
+will be
+based on the credit spreads and the
+credit default swaps." Fascinating,
+fascinating stuff. So Josh is somewhere.
+It's way too late for Josh. So he's
+grinder bound for sure. I'm gonna have
+to manage the old screen share. Let's go
+over to this Substack article. Now this
+thing is incredibly
+I mean this is like a 5,000word paper,
+but this uh so this is from
+Groundbreaker. And again, this was uh
+referred by Michael Bur. So, I forgot
+what he said in his Twitter post, but
+he's basically like, "This is a
+must-read." So, when Michael Bur says,
+"Hey, this is a must readad. I'm going
+to read it." And we're going to go
+through the parts that I've highlighted,
+it's way too long to go through, and
+it's way too extensive to go through
+every detail. So, I think what I'm going
+to do is tomorrow's whiteboard that I
+film on Tuesday. It usually comes out on
+Friday on uh Wednesday night. I'm
+probably going to go over this in the
+three simple fast steps that are never
+simple and never fast.
+So first thing he talks about Mr.
+Groundbreaker
+is November 2008. John Paulson, we all
+know John Paulson explained to Congress
+how his firm had made about 15 billion
+in 2007. He said his firm had become
+very concentrated, very concerned,
+excuse me, about weak credit
+underwriting standards.
+And it's history just repeats itself,
+guys, over and over and over again. Why?
+Why do we never learn the lessons of the
+past? Because it's just human
+hardwiring. It's we have recency bias.
+It's just humans are going to human. And
+that's why these cycles always always
+play out.
+How did we not learn? How did we not
+learn from the GFC?
+Because we're all just humans and this
+is what we do.
+Getting back to the article here. So, it
+starts with John Pollson. That's how
+he's setting up the story. And then he
+references Moody's S&P. They rated
+riskier slices of subprime mortgage
+bonds as investment grade. We all know
+the story. We all know how that worked.
+But what we don't realize is there was a
+tell.
+This is key. There was a tell that if
+you would have ignored the credit rating
+and actually looked at what the market
+was telling you, the writing was on the
+wall. You could have seen the black swan
+before it hit.
+And the punchline is the author, Mr.
+groundbreaker
+is highlighting the fact that we're
+seeing the exact same thing play out in
+the world of AI and a in the AI capex
+bubble. So here you go because the paper
+was R in other words their debt was
+rated at investment grade it could be
+financed as investment grade Sterns
+Lehman ran at more than 30 times
+leverage funded an overnight repo. Now,
+the reason I highlighted this is because
+if you guys watch my video on Saturday
+about that bank failure, which was the
+biggest since 2023, I believe about six
+billion. I said, "Look, this isn't just
+about a bank failure. It's about what
+this does to perceive counterparty
+risk." Because if it increases it within
+the
+financial system, then you're going to
+have a slowdown in the circulation of
+money and credit. very least you're
+going to have an increase in the amount
+of collateral that's demanded if you're
+trying to get overnight funding or any
+funding for that matter. And it's not
+only going to increase the CL, it's
+going to likely increase the interest
+rate,
+which makes borrowing cost prohibitive
+for entities that have to borrow every
+single night or every single week just
+to survive. And that's the real risk. It
+isn't just that some $6 billion bank
+went bust.
+So that's what I highlighted this for to
+so you guys understand how important
+overnight repo is not just to back in
+the day to bear Sterns Leman but today
+to the entire ecosystem
+and if you can't borrow and repo
+overnight repo or if you have a interest
+rate that you can't afford or if you
+don't have the collateral that's
+required
+you're you're cut off bud no moss
+And then if you're cut off with
+liquidity, it's game over.
+Every single layer carried only the
+equity that a near zero default rate
+required.
+You see? So, if they just have a 1%
+loss, let's say, and you only have 1%
+equity, if it just goes down from 100
+cents on the dollar down to 99 and you
+only have 1% equity,
+again, it's game over, friend. You're
+tits up. You're done sauce.
+And it's the exact same concept that's
+happening right now in the AI ecosystem.
+So, the mispricing began with the
+ratings. leverage turned it into a
+crisis.
+That that is why Paulson did not need
+every borrower to default. He only
+needed the market to repric the chance
+of a default correctly. In other words,
+if we just fast forward to today, even
+if these things don't default, all we
+need is a repricing of the ratings
+down to where the market is pricing the
+risk, the credit risk. based on the
+credit default swaps and the CDS.
+The exact same thing. Exact same thing.
+So he says what led
+that mispricing was the ABX index
+launched in January 2006. It gave
+subprime mortgage bonds which almost
+never traded another key guys. This is
+another key. If you watched my video on
+Saturday, you saw that the what what do
+they call it? The um
+the portion of the balance sheet, the
+portion of their assets, this bank that
+went bust just last quarter, the default
+rate or the non uh performing loans I
+think they'd call it. So basically the
+people that aren't paying was like less
+than 0.5%.
+Less than 1% basically. And in one
+quarter, 3 months, the non-performing
+loans on their balance sheet went from
+sub 1% to 70%
+70%.
+In three months,
+in three months. So, how could all of
+these assets, in other words, these
+loans, how could they be priced at 100
+cents on the dollar three months ago?
+Well, because they don't trade
+the It's just like the the the uh
+private credit like Black Rockck and the
+Finmeister tells you, "Oh yeah, it's
+worth 100 cents on the dollar and
+everyone just believes him and then
+everyone just prices everything as
+though what he is saying is true." But
+how do you know? You've never tried to
+sell anything. And once you try to sell
+something, it's like, "Oh yeah, sorry.
+Not worth 100 cents on the dollar.
+actually worth 30 cents on the dollar.
+See, once you get a market price, you
+get price discovery.
+That's when the stuff hits the old fani.
+And the point of this article is that
+the actual price, the market price, if
+we had price discovery, is way closer to
+what you're seeing in CDS
+than it is with the credit agencies. Not
+just in '08, but today.
+Let's keep going here.
+Moody's managing director, and this was
+back in '08, I believe. Moody's managing
+director said internally, "The agency's
+errors made it look either incompetent
+at credit analysis, which is their job,
+or like we sold our soul to the devil
+for revenue.
+I'll let it's probably a bit of both.
+But why would they be doing that again?
+Now,
+so here's a great chart on this ABI re
+ABX, excuse me, repriced subprime months
+before the agencies. months before the
+agencies.
+The ABX was the first public measure of
+how far the ratings had understated the
+risk and therefore what the bonds and
+the leverage built on them were actually
+worth. And again,
+this is a direct comparison, direct
+parallel with what we're seeing today as
+he highlights
+later on down the article in terms of
+the credit rating and the the credit
+rating versus the reality of what the
+market is screaming at you, waving this
+huge red flag. And then you say, "Okay,
+George. Well, there's a lot more
+systemic risk or there was a lot more
+systemic risk risk back in '08 than
+there is today." Wrong. This guy points
+it out incredibly that you don't you
+can't even conceptualize
+the amount of counterparty risk and
+systemic risk that's actually out in the
+system. And he takes it all the way
+through to even the cap rates of the
+data centers themselves.
+Which is ironic because why did that
+bank blow up? Because they had so much
+exposure to multif family which has
+exposure to you guessed it the cap rate.
+Cap rate goes up value goes down. Much
+of the AI build sits off balance sheet
+which is never a good thing in leased
+data center campuses that rarely trade
+and have no public price. Again, big
+effing problem. What does
+what does trade what does trade is the
+credit of the companies standing behind
+them. See, here's where we're getting
+into the good stuff. Open AI, Anthropic,
+and Neoclouds could not finance campuses
+on their own credit. So, what do they
+do? They borrow someone else's credit.
+So, we're we're not only
+Jeez
+Oh, this is just completely insane.
+They're not only borrowing money that
+they can't pay back, but they're
+borrowing people's credit score
+that that their credit score
+itself is a fugazi.
+It would be like you being 16 and you
+need your parents to co-sign a on a
+loan, but their 700 credit score that
+they're that you you are basically
+renting from them is fake. they have
+like a 400 credit score and they just I
+don't know did like did some Photoshop
+or something like that and they just
+faked it that they have a 700 and that's
+what you're using to rent to cosign on a
+loan that you yourself can't afford.
+That's basically what's happening here.
+Let's keep going.
+Nvidia guaranteeing Open AI's lease in
+Ohio.
+So why is Jensen so important? Why was
+Sam Alman
+freaking out when they fired Jensen
+because he knows that the CFO chick
+ain't going to guarantee any more loans
+for Open AI. You're on your own. And
+Open AI, Sam knows that if he's on his
+own, if Jensen isn't there propping him
+up, he's done. He's it's it's game over.
+Like the mortgage bond insurers, these
+companies rent their credit to
+obligations that could not earn it on
+their own.
+And by the way, what does it do to
+their, like I said, what does it this do
+to Nvidia's credit rating? It makes it
+even higher. Why? Because this means
+that OpenAI can funnel them more and
+more money which are more Fugazis and
+that just increases their revenue,
+increases their share price, increases
+their credit rating, and then they lend
+that credit rating, which like we said
+is complete BS to Open AAI to go ahead
+and borrow from the Finmeister
+and then give that money right back to
+Jensen in the form of buying more GPUs.
+I mean, it's this is just this is
+absurd. This is completely absurd. Let's
+keep going. Since the end of June, the
+swaps have blown out. Broadcom SW swap
+swaps and credit default swaps up 155%.
+So this is the price of the insurance
+against them defaulting
+defaulting.
+So the price goes up, the risk of you
+defaulting goes up as well.
+Broadcom up 155%. Nvidia up 130%. Oracle
+up 80, Meta up 60, Coreweave has roughly
+doubled. The CDX index of engressment
+investment grade credit by contrast has
+barely moved over the past year. You see
+what's happening here, guys? So, the the
+people that are actually trading in the
+marketplace and the people that are
+actually willing to ensure their debt
+are like, "No, no, no, no, no. We need a
+much higher price." Why? The risk
+premium. The risk premium goes up. You
+got to pay a higher price.
+So you got to pay 155% more. Why?
+Because the risk goes up. So then why
+aren't the the why do they still have a
+AAA credit rating? Why are they still
+investment grade? The qu the answer is
+they're not,
+but they're getting credit as though
+they are,
+which is part of the problem. A big part
+of the problem. Every rated player
+trades four to seven notches below its
+agency rating. This Look, if you have to
+pay attention to one chart this entire
+video.
+Yeah, good.
+Make sure we're doing the screen share
+there. If you like a a a screenshot
+of one chart, let it be this one right
+here.
+Every rated payer trades four to seven
+notches below its agency rating.
+Below.
+So here's the agency rating and here is
+the market rating based on the CDS.
+So completely ignore
+or what what should be ignored
+is this open circle, this white circle
+because this is a fugazi.
+But you see, they're able to Microsoft,
+and I'm just making this up, but they
+would be able to lend their AAA credit
+score if they co-sign on a loan to
+OpenAI.
+But they ain't a triple A rating.
+They're an A+ as of right now. Most
+likely getting worse. So you see what
+happens is if that loan that went to
+OpenAI, that's let's just say at a 10%
+interest rate because Microsoft was a
+co-signer at a AAA,
+if they repric the loan
+with Microsoft being a A+,
+then what happens to the value of the
+loan?
+it plummets. It's just like the cap rate
+going up on a multif family apartment
+building or on a a commercial office
+building or something. Cap rate goes up,
+price goes down. So, the price of all of
+this debt just completely takes a 50%
+haircut. Whose balance sheet takes the
+haircut?
+It's
+It's the banks. It's the banks.
+I mean this is look at this.
+Ah shoot alphabet
+double A+
+the market is saying wrong triple B+.
+Here's where it gets terrifying
+and I'll tell you why. Meta the market
+is saying triple B minus. Nvidia tripleB
+minus. Why is that important? Because
+this is the cut off for investment
+grade.
+You see, if
+if it keeps going like it's going
+and the market rerates them to below
+triple B minus and then the ratings
+agencies inevitably have to catch up.
+Sure. Invest.
+I mean, what happens to the junk debt
+market? It it lit it blows up. And let
+me show you why I'm saying that.
+Right here, look, the junk debt market
+is 1.7 trillion. Sounds like a lot until
+you look at the investment grade. 8.6
+trillion. 8.6 trillion.
+So what happens if you have hundreds of
+billions of dollars of debt
+that gets rerated down to where it
+should be lower than investment grade
+that the interest rates just absolutely
+skyrocket in junk debt which leads to
+mass bankruptcies.
+Microsoft rated. Okay, we went over
+that.
+Here's just another way, another visual
+to show you the what the credit rating
+should be and versus what the ratings
+agencies are giving them.
+Agency ratings lag by design. A
+downgrade can set off collateral calls
+and forced selling.
+Yeah,
+that's an understatement. So, you see
+what he's what he's referencing.
+These Moody's and S&P, you know, these
+ratings agencies, they're like, I don't
+know, we we we don't want to do
+something too drastic. So, they're
+really not making their decision based
+on the true credit rating. They're
+making their decision based on how this
+will disrupt the market and the systemic
+risk that could be involved from them
+like we just said, going from a triple B
+minus
+or investment grade down to junk or just
+what we were saying before that just
+going from AAA down to single A. how
+that every all the debt they co-signed
+on the value of that debt just blows up.
+The AI build carries the default risk of
+a high yield credit. Yet, it was valued
+and levered as if it's investment grade.
+This is Pollson's fundamental mispricing
+of credit risk. Now, they're going back
+to '07, but you they're showing you how
+this applies directly to 2026.
+The AI bill 5.3 sits between those two
+readings, roughly where Wall Street
+stood in the spring of 2007.
+And what's another thing that they point
+to right here, check this out. Oracle
+right now, 316
+basis points. These are uh or their
+swaps, credit default swaps are trading
+here. Oracle swaps already trade wider
+than Bear Sterns did in January of 2008.
+So for you youngans watching the video
+right now, Bear Sterns went tits up
+about six months later.
+About six months later. And to be clear,
+at that time in January 2008, 6 months
+before they went tits up, their credit
+default swaps were cheaper than oracles
+are today.
+Look, it's not just Oracle. Look at
+SpaceX.
+And look where Nvidia is now. And this
+is staggering. I was just looking at
+another chart that was not in this
+Substack article where they showed the
+companies in the world that have the
+most positive cash flow
+that the the positive free cash flow.
+Nvidia number one. Number one.
+Yet look what's happening to their
+credit default swaps.
+What does that tell you about their
+revenue?
+It it means it's all BS. It's all BS
+because it's just Jensen saying, "Hey,
+I'll give you 100 billion to invest in
+your company." And then they just take
+that hundred billion right back because
+they're buying GPUs. And he double books
+it as revenue. He's like, "Oh, anyone
+else want anyone else? Anyone else? Oh,
+hey, Meta. Sure. Here's a hundred
+billion for you. We'll invest in your
+company. We'll give you a loan,
+whatever."
+And then Zuckerberg just takes the
+hundred billion, gives it right back to
+Jensen. Wow, look at that. Another
+hundred billion in revenue. It's just
+his money going around and around and
+around and around and it makes it looks
+like he's making trillions of dollars
+when it's really just the same dollar
+that's going around velocity.
+The lab's valuations were built on
+private rounds, many led by the
+hyperscalers, chip makers that seldom
+compute and the same companies anchored
+anthropics IPO.
+If this needed to I if you were saying
+to yourself, b boy, I wish this was more
+incestuous
+because there's just not enough risk.
+Well, here you go. This is for you.
+Those valuations let the lab
+labs sign commitments they cannot yet
+pay from revenue.
+How many times have I talked about this?
+They don't have an economic model. There
+is no economic model. Is the demand
+there? Absolutely it is. Just as the
+demand would be there for a business
+that sold $20 bills for 10 bucks.
+It's the exact same. And we're just
+leveraging up the entire economy and the
+entire stock market on business models
+that are selling $20 for 10 bucks.
+So, so those valuations
+let labs sign commitments they cannot
+yet pay from revenue which be which
+become the backlogs for Oracle.
+So you see what's happening is let's
+just say that you own a business and
+you've got accounts receivable. Okay.
+Well, your accounts receivable that go
+I'm not a pro at GAP accounting, but I I
+would assume that that goes into that
+that somehow benefits you
+as far as your financial statements.
+So imagine that if all your accounts
+receivable was from a company that has
+no chance of paying you back and has to
+borrow someone's credit score that just
+created their credit score by using
+Photoshop.
+That's what's happening here.
+So about 40% of the combined backlogs,
+accounts receivable for Microsoft,
+Oracle, Amazon, and Google is owed by
+OpenAI and Anthropic. In other words,
+companies whose business model is
+selling $20 for 10 bucks.
+What could go wrong?
+I mean, this is just how can you read
+this
+and and not just pull your hair out with
+frustration and say, "What are we doing?
+What are we doing? This is just such an
+obvious game of musical chairs."
+And the longer this goes on, the bigger
+the risk.
+The hyperscalers then point to their
+backlogs to support their own valuations
+and their own credit
+and lend that credit back to the
+guarantee
+the labs leases back to guarantee the
+labs leases.
+I mean this isn't just circular
+financing.
+This is circular credit scores.
+I mean
+this is unbelievable.
+But but yet it's it you can't deny it.
+It it's just the truth. It's not like
+this is it's this guy's opinion. This is
+he's just stating the reality that
+everyone's just trying to sweep under
+the rug because they want the music to
+continue playing.
+When Moody's cut both
+uh let's see, when Moody's cut both in
+June 2008, it cut the bonds. They
+wrapped in the same action.
+Yeah.
+So, whoever is lending to these entities
+that need the co-signer, those entities
+are going to get blown up. There's going
+to at least a hole is going to be blown
+in their balance sheet. Whether they go
+bust or not, we'll have to wait and see.
+Because what happens is again that if if
+you're you have to include a risk
+premium into the interest rate. So if
+you're lending at a 7% interest rate,
+but the market reprices that at a 12%
+interest rate because there's an inverse
+correlation between the interest rate
+and the price or the value of the bond,
+the value of the bond plummets.
+And you see what they're doing is
+they're taking the rented credit score
+that in and itself is a fugazi and
+that's how they're getting to the 7%
+interest rate. But when the hits
+the fan and and the price discovery, we
+actually have some price discovery, then
+all of a sudden that credit rating goes
+from here to here and the interest rate,
+like we said, goes from 7 to 12.
+And that's when you go that's when you
+see the mushroom cloud.
+The credit enhancement, that's a nice
+way of saying it, is the entire margin
+that made the project viable. Another
+thing that I've been saying till I'm
+blue in the face that these projects at
+at a going rate of interest, a market
+rate of interest, that all of this
+lending would never ever ever ever
+happen because the project wouldn't make
+sense because the hurdle rate's too
+high.
+Here's where they start getting into the
+actual
+uh cap rate for the data centers
+themselves and which is something that
+any real estate guy or gal can totally
+understand. The campuses are financed
+against the guarantor's investment grade
+credit rather than their own economics.
+Wow. Think about this. Let me read that
+again. Let guys, let this sink in.
+The data centers are financed against
+their credit rating rather than their
+own ability basically to pay back the
+loan.
+Wow.
+because a campus is worth the credit
+behind its lease, which is all
+It's all It's like everyone
+It's like the emperor is wearing no
+clothes. Like everyone knows this is
+ but they just keep pretending
+that it's real
+because they don't want the music to
+stop.
+Every gap between a payer's agency
+rating and its market implied rating,
+which we've been going over this whole
+video, translates directly into the cap
+rate and the collaterals value. Cap rate
+up, value down.
+That's another thing that I haven't even
+addressed. I mean, how many of these
+data centers are being used as
+collateral
+at at at at
+this price to borrow even more money and
+to do even more financial engineering
+once it gets rerated?
+Whole house of cards
+because everything is leveraged on top
+of that rating.
+It's like that's really the last Jenga
+piece in the puzzle. It's that credit
+rating.
+Everything is built on top of that.
+A wider swap raises the discount rate on
+every campus data center behind the
+tenant, which raises its cap rate,
+lowers its value. Exactly what we just
+said.
+One grid turns a swap into a rating, a
+default probability,
+and a cap rate. This is just basically a
+visual representation of the systemic
+risk that we've been talking about in
+this entire video.
+Unbelievable.
+And look at this. I'm only halfway
+through the article.
+I mean, if you're on Substack, guys, you
+got to check that out. And if you need
+the what is it, the LTRD
+or or TL too long, didn't read TLDDR.
+There you go. Then you can just watch my
+whiteboard video on this topic. I'm
+going to just try to put it in the
+simplest terms possible like I usually
+do on these whiteboard videos so you
+guys can understand the the concepts at
+play here and you can understand the
+risks and you can include those risks
+the reality not the fugazi but you can
+include the real risks into your
+decision-making process. All right guys
+like I said on the next on the last
+video I get so many of you saying George
+I get it. This all makes sense. What do
+I do about it? for if that's you, then I
+just created a incredible product for
+you online. It's a fantastic resource,
+great tool. You got to check it out.
+It's uh Rebel Capitals Premium is what
+we're calling it. And it's two research
+reports every single month. We got a
+watch list there of the stocks that I'm
+looking at. We've got signals for gold,
+uh Bitcoin, the S&P 500, the NASDAQ. We
+have an AI tool that's trained on all my
+favorite investing books. Um we got an
+incredible community in there. I mean,
+you have to check it out. It's an
+incredible value. You can't beat it. So,
+you can check that out at
+georgegam.compremium.
+All right, guys. On that bombshell,
+enjoy the rest of your afternoon as
+always.
+Make sure you're paying attention first
+and foremost, and make sure you're
+standing up for freedom, liberty, free
+market, capitalism. See you in the next
+video.
