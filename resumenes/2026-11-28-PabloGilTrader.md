@@ -6,4 +6,4 @@
 
 **Tono:** neutro: es una lista de métricas a vigilar, sin recomendación.
 
-**Nota cruzada:** para la valoración inversa y los escenarios, ver [[2026-11-22-PabloGilTrader--oKt4VaiEMM]]. Al día siguiente publica un vídeo largo de educación financiera sin contenido de mercado ([[2026-11-29-PabloGilTrader]]).
+**Nota cruzada:** para la valoración inversa y los escenarios, ver [[2026-11-22-PabloGilTrader--oKt4VaiEMM]]. Al día siguiente publica un vídeo largo de educación financiera sin contenido de mercado ([[2026-11-29-PabloGilTrader]]). El 30 el canal vuelve a publicar este mismo clip, idéntico palabra por palabra ([[2026-11-30-PabloGilTrader-2YCRBY-XFvY]]).

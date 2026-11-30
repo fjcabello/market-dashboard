@@ -35,3 +35,5 @@
 **Conflicto de interés:** el vídeo termina promocionando su producto de pago. Trata a McElroy como fuente y lo presenta como amigo personal, que además compra activos en dificultades.
 
 **Nota cruzada:** extiende a la banca la metáfora de la concentración en Jensen Huang de [[2026-11-27-GeorgeGammon]], donde abrió un largo en DIA contra un corto en QQQ, y de [[2026-11-24-GeorgeGammon]] (Nvidia como "banco central" de la IA).
+
+**Nota cruzada (seguimiento):** el vídeo prometido sobre el artículo recomendado por Burry se publica el 30 ([[2026-11-30-GeorgeGammon]]), centrado en los CDS de las empresas de la IA. Ahí sitúa esta quiebra como "la mayor desde 2023", no "en dos años".
