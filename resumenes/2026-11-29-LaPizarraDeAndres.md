@@ -36,3 +36,5 @@
 **Conflicto de interés:** todo el vídeo son **posiciones propias** compradas en directo (unos 92.000 € en las cinco empresas con importe, más una sexta sin nombre). Tiene relación con la directiva de Amper y Nextil (conoce al CEO de Amper y entrevistará al de Nextil), y el vídeo está patrocinado por Investing Pro y MyInvestor.
 
 **Nota cruzada:** en [[2026-11-04-LaPizarraDeAndres]] y [[2026-11-01-LaPizarraDeAndres]], Amper y Nextil ya aparecían como posiciones débiles de la cartera del canal. En [[2026-11-26-LaPizarraDeAndres]] defendía que Nvidia y Sandisk estaban baratas con los mismos múltiplos de Investing Pro.
+
+**Nota cruzada (seguimiento):** en el repaso mensual de [[2026-12-01-LaPizarraDeAndres]] dice que Amper y OHLA "se han visto bastante beneficiadas" tras las elecciones y le "salvaron un poco el mes".

@@ -30,3 +30,5 @@
 **Conflicto de interés:** el vídeo termina promocionando su producto de pago. Las cifras de CDS y calificaciones salen del artículo de un tercero recomendado por Burry, sin otra fuente.
 
 **Nota cruzada:** cumple lo anunciado en [[2026-11-28-GeorgeGammon]], donde prometía un vídeo sobre el artículo recomendado por Burry, y reutiliza el caso de United Fidelity. Ese mismo día publica otros dos vídeos: la posible subida de 50 pb de la Fed ([[2026-11-30-GeorgeGammon-J75LRvboTJg]], donde anunciaba este) y un ataque al altruismo eficaz en Anthropic ([[2026-11-30-GeorgeGammon-HOpFaGeUhYY]]). La "financiación circular" de Nvidia ya era su tesis en [[2026-11-23-GeorgeGammon]].
+
+**Nota cruzada (seguimiento):** al día siguiente ([[2026-12-01-GeorgeGammon]]) vuelve sobre el mismo artículo, con un gráfico nuevo de Oracle (basura implícita desde finales de 2025, rebajada un solo escalón en julio de 2026), a raíz de la emisión de bonos convertibles de Amazon.

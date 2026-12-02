@@ -35,3 +35,5 @@
 **Nota cruzada:** mantiene el calendario de [[2026-11-20-JoseLuisCava]] (crisis de liquidez e intervención en el primer trimestre de 2027, con mínimos "en torno a marzo") y la idea de [[2026-11-27-JoseLuisCava-L_q7QbxBYhg]] de un rebote sin cambio de fondo. El clip del mismo día ([[2026-11-30-JoseLuisCava-sXjSwEdgt5A]]) presenta Bitcoin como indicador adelantado de la liquidez global.
 
 **Contraste con otros canales:** George Gammon ([[2026-11-30-GeorgeGammon-J75LRvboTJg]]) coincide en que subir tipos sería un error ante una inflación de oferta, pero lee el DXY (104,39) camino de 105 por las expectativas de una subida de 50 pb, no como un techo. Sobre la quiebra, Gammon ([[2026-11-28-GeorgeGammon]]) la sitúa como la mayor desde Republic First, en 2024, y Cava dice que algo así "no sucedía desde 2024".
+
+**Nota cruzada (seguimiento):** al día siguiente ([[2026-12-01-JoseLuisCava]]) atribuye el rebote bursátil a flujos de opciones, CTA y fondos de pensiones, no a la economía, y repite que espera una crisis seguida de inyección de liquidez con Warsh.
