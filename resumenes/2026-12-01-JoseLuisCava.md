@@ -23,3 +23,5 @@
 **Nota cruzada:** encaja con [[2026-11-30-JoseLuisCava]], donde esperaba "un rebote" pero situaba el suelo en el primer o segundo trimestre de 2027 y preveía "una inyección masiva de liquidez" con Warsh.
 
 **Contraste con otros canales:** George Gammon ([[2026-12-01-GeorgeGammon]]) usa el mismo día los CDS de la IA (Nvidia en BBB− implícito) y la emisión convertible de Amazon para defender que la financiación de los hiperescaladores se está agotando.
+
+**Nota cruzada (seguimiento):** en [[2026-12-10-JoseLuisCava]], tras la subida de 25 pb de la Fed, mantiene que la bolsa aguanta por el colchón del vencimiento de opciones, que ahora fecha el **16 de diciembre** (aquí decía el 15), y que la caída llegará después. Repite que Warsh prepara una crisis y luego un QE masivo, ya situado tras el segundo trimestre de 2027.

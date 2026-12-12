@@ -33,3 +33,5 @@
 **Nota cruzada:** continúa directamente [[2026-11-30-GeorgeGammon]] (los CDS de la IA a partir del artículo recomendado por Burry), del que retoma la calificación implícita de Nvidia y Microsoft y los 316 pb de Oracle. La concentración en Nvidia ya era el hilo de [[2026-11-28-GeorgeGammon]].
 
 **Contraste con otros canales:** José Luis Cava ([[2026-12-01-JoseLuisCava]]) usa el mismo día los CDS de los hiperescaladores (los de Nvidia "en máximo histórico") para decir que el rebote bursátil es engañoso y que el problema es de financiación.
+
+**Nota cruzada (seguimiento):** en [[2026-12-10-GeorgeGammon-iiI0wOUUPOg]] cifra el capex en IA en "un billón" en 2026 (aquí, "800.000 millones al año") y mantiene que basta con que baje a 900.000-700.000 millones para provocar una recesión técnica. En [[2026-12-10-GeorgeGammon]] ve a Nvidia cerca de mínimos de 2026 y vuelve a llamarla el "banco central" de la IA.

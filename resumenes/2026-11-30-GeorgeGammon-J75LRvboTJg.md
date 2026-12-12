@@ -25,3 +25,5 @@
 **Nota cruzada:** en [[2026-11-25-GeorgeGammon]], los futuros daban una probabilidad del **0%** a los 50 pb y del 2,5% a una pausa. La quiebra bancaria a la que alude es la de [[2026-11-28-GeorgeGammon]].
 
 **Contraste con otros canales:** José Luis Cava ([[2026-11-30-JoseLuisCava]]) también cree que subir tipos sería un error ante una inflación de oferta que espera ver cerca del 2% en 2027, pero sitúa el DXY en la resistencia de **105-106,20** y cree que está empezando a formar un techo, mientras que Gammon lo ve camino de 105 empujado por las expectativas sobre la Fed.
+
+**Nota cruzada (seguimiento):** la Fed subió finalmente **25 pb**, no 50. En [[2026-12-10-GeorgeGammon-iiI0wOUUPOg]] la curva 2-10 aparece en **14 pb** (4,82% y 4,96%), frente a los 18 pb de este vídeo, y Gammon habla de nóminas de **−6.000**, lejos de los 200.000 que contemplaba aquí.

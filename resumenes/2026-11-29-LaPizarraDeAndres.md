@@ -38,3 +38,5 @@
 **Nota cruzada:** en [[2026-11-04-LaPizarraDeAndres]] y [[2026-11-01-LaPizarraDeAndres]], Amper y Nextil ya aparecían como posiciones débiles de la cartera del canal. En [[2026-11-26-LaPizarraDeAndres]] defendía que Nvidia y Sandisk estaban baratas con los mismos múltiplos de Investing Pro.
 
 **Nota cruzada (seguimiento):** en el repaso mensual de [[2026-12-01-LaPizarraDeAndres]] dice que Amper y OHLA "se han visto bastante beneficiadas" tras las elecciones y le "salvaron un poco el mes".
+
+**Nota cruzada (seguimiento):** en [[2026-12-03-LaPizarraDeAndres]] NagaCorp ha caído a 1,75 HKD (−21% en el mes; su posición, en −10/−11%) por un decreto chino contra el juego en el extranjero. Andrés la mantiene. También dice haber comprado Grifols en este vídeo, aunque aquí no aparece con nombre, y que cae ~10% tras destituir al consejero delegado.

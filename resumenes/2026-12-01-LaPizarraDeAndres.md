@@ -25,3 +25,5 @@
 **Conflicto de interés:** posiciones propias en Amper y OHLA, también en su cartera personal. Gestiona carteras de altos patrimonios con Andbank, que muestra en el vídeo.
 
 **Nota cruzada:** en [[2026-11-29-LaPizarraDeAndres]] invirtió en directo unos 100.000 € en pequeñas compañías, entre ellas Amper (52.000 € a 4,44) y OHLA, dos días antes de que, según dice aquí, subieran tras las elecciones. En [[2026-11-01-LaPizarraDeAndres]] (cierre de octubre) llevaba +7,40% en el año y dos meses negativos seguidos.
+
+**Nota cruzada (seguimiento):** en [[2026-12-03-LaPizarraDeAndres]] NagaCorp y Grifols caen un 10-12% por noticias y Andrés las mantiene. En [[2026-12-09-LaPizarraDeAndres]] enseña el informe de noviembre de la cartera 60/40 de Andbank: −0,03% en el mes y +8% en el año (en otro momento dice 8,6%), 4,31 puntos sobre su índice.

@@ -17,3 +17,5 @@
 **Tono:** no aplica; vídeo educativo.
 
 **Conflicto de interés:** es autor del libro *Independízate de Papá Estado*, que promociona, y **cliente de Indexa Capital desde 2016**, con su cartera allí; deja en la descripción un enlace de invitación con ventaja para quien abra cuenta.
+
+**Nota cruzada (posterior):** en [[2026-12-07-CarlosGalan]] vuelve a defender la indexación global (MSCI World y emergentes frente al 90/10 en S&P 500 de Buffett), con el mismo enlace de Indexa.

@@ -1,0 +1,32 @@
+# 2026-12-08 — GeorgeGammon
+
+**Tesis principal:** Directo dedicado a desmontar el libro blanco de **Microsoft** (firmado por su presidente, Brad Smith, y respaldado minutos después por su consejero delegado) que pide al Gobierno regular la IA, y la "rara advertencia conjunta" de OpenAI, Anthropic, Google y Microsoft. Para Gammon, cuando las élites "leen exactamente el mismo guion" y el guion "no tiene sentido", hay "un motivo oculto": crear miedo para conseguir tres cosas, **poder**, **un rescate público** y **eliminar a la competencia** (un duopolio OpenAI-Anthropic "que no pueda quebrar"). Su "caso base" es que la campaña demuestra lo "desesperados" que están los laboratorios, porque "el juego de las sillas musicales está a punto de terminar" y saben que pronto "necesitarán ser rescatados igual que los bancos" en 2008. No es un vídeo de niveles ni de datos de mercado, sino de tesis política sobre la burbuja de la IA.
+
+**Puntos clave:**
+
+- **El "guion" común:**
+  - Titulares: "Empresas tecnológicas emiten una rara advertencia conjunta"; Dario Amodei, "debemos controlar la frontera"; se suman **Condoleezza Rice** y la **NSA**. Lo compara con el discurso único de 2020 sobre la pandemia ("el riesgo estaba estratificado por edad, pero todos tenían que tomar esto").
+  - Cita a Zero Hedge: **Anthropic bloquea a Claude para que no rompa códigos** (criptografía) "días después de decir que no era una amenaza". Si pueden "ajustar su producto", pregunta, ¿para qué hacen falta leyes que "convenientemente les darían un duopolio"?
+  - Hace suya la idea de Tom Woods (*The Tom Woods Show*): el poder se usurpa con miedo y con objetivos "incuantificables" que nunca terminan, como la guerra contra el terrorismo o contra las drogas.
+- **Los cinco pasos de Microsoft, uno a uno:**
+  1. Límites legales a las capacidades "más peligrosas", prohibiéndolas al sector privado: "démoselo al Gobierno para que solo ellos puedan usarlo"; invoca la Segunda Enmienda y Alemania Oriental.
+  2. Regulación con evaluaciones gubernamentales: "¿a quién vamos a poner a cargo? ¿Nancy Pelosi? ¿Elizabeth Warren? ¿AOC?".
+  3. Movilizar el ecosistema tecnológico, con obligación para los proveedores de nube de "conocer a los clientes": lo traduce como que "todas las IA los estén espiando".
+  4. Resiliencia social y respuesta a "incidentes de IA": "¿quién define qué es un incidente?".
+  5. Colaboración internacional (GAFI, G7, Naciones Unidas): "palabras sin sentido", comparables a la agenda del Gran Reinicio del Foro Económico Mundial.
+  - Objetivo declarado: que el Congreso apruebe una ley "integral y ambiciosa" de seguridad de la IA, bipartidista, en el **primer semestre de 2027**.
+- **La contradicción que señala:** o la IA no es peligrosa y quieren "acaparar poder", o es incontrolable y la regulación "no servirá de nada": "no pueden ser ambas cosas". Y si "ni Anthropic ni OpenAI pueden detenerlo, ¿cómo va a poder Nancy Pelosi?". Sugerir que hay actores malintencionados "y no incluir al Gobierno" es "absurdo".
+- **La pausa tras entrenar modelos = frenar el gasto en I+D:** el libro blanco propone "un breve periodo de espera después de entrenar un nuevo modelo", y OpenAI anunció "exactamente lo mismo" el mismo día. Para Gammon, Anthropic y OpenAI "incineran dinero" con cada modelo de frontera ("miles y miles de millones"), por eso sus *tokens* son más caros que los de los modelos chinos; frenar la carrera les permite seguir ingresando sin el gasto inicial, "mantener la música sonando un poco más". Lo escenifica como una llamada inventada entre Dario y Sam ("estamos acabados").
+- **Conflicto de interés de Microsoft:** cita un análisis (generado con IA, reconoce) según el cual Microsoft tiene "un fuerte incentivo" para que OpenAI y Anthropic sean **solventes**, porque es a la vez su **arrendador en la nube, inversor de capital y competidor**, y ha invertido "enormes gastos de capital en centros de datos respaldados por la demanda contratada" de esos clientes, "principalmente OpenAI". Analogía: un casero cuyos inquilinos solo pueden pagar si se aprueba una regulación. También menciona la "plataforma unificada de observabilidad y control de IA" de Microsoft ("señor 1984", "Ministerio de la Verdad").
+- **Participación pública y garantía implícita:** si el Gobierno toma posiciones (recuerda que Trump "ha estado hablando" de una participación en **Nvidia**), las empresas se convierten en "Fannie y Freddie", con garantía implícita de que no las dejarán caer.
+- **KYC y FATCA:** el documento "sigue y sigue" con el KYC (conozca a su cliente) y lo vincula al 11-S. Cita un informe según el cual FATCA costaba unos **10.000 millones al año** y recaudaba unos **2.000 millones**. **A señalar:** él mismo avisa de que "solo estoy lanzando estos números".
+- **Lagarde al frente del Foro Económico Mundial:** afirma que **Christine Lagarde** ha sustituido a Klaus Schwab al frente del WEF, lo que "te dice quién manda realmente a escala global", y prevé que seguirá "el mismo manual". No cita fuente y reconoce que no ha hecho vídeo sobre ello.
+- **Tono personal:** no quiere invertir "en el S&P 500" porque ve "burbujas masivas", ni dejar el dinero en el banco por la inflación; anuncia que su estrategia está en el producto de pago.
+
+**Activos mencionados:** Microsoft, OpenAI, Anthropic, Google, Nvidia (posible participación pública), S&P 500 (lo evita por burbuja), oro, Bitcoin y Nasdaq (solo en la promoción). Sin niveles de precio.
+
+**Tono:** muy bajista con la burbuja de la IA ("hiper-fracasos" que buscan rescate) y abiertamente político (antirregulación, anti "planificadores centrales", "malthusianos" y "eugenistas"); prevé otra crisis "como la del 2008", "no es cuestión de si, sino de cuándo".
+
+**Conflicto de interés:** el vídeo se cierra promocionando su producto de pago, aquí llamado **Rebel Capitalist Pro** (en otros vídeos, "Premium"), con señales para S&P 500, oro, Bitcoin y Nasdaq "basadas en mi propia cartera".
+
+**Nota cruzada:** prolonga la idea de [[2026-11-30-GeorgeGammon]] y [[2026-12-01-GeorgeGammon]] de que la financiación de la IA se está agotando: aquí la regulación es la vía para que OpenAI y Anthropic, de quienes dependen las carteras de pedidos de los hiperescaladores, acaben rescatados. Ya atacaba a Anthropic por el altruismo eficaz en [[2026-11-30-GeorgeGammon-HOpFaGeUhYY]]. Dos días después ([[2026-12-10-GeorgeGammon-iiI0wOUUPOg]]) remite a este vídeo para acusar también a la Fed de decir cosas que "no tienen sentido".

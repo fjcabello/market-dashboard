@@ -1,0 +1,29 @@
+# 2026-12-09 — JoseLuisCava
+
+**Tesis principal:** Vídeo grabado en Madrid con "buenas noticias" sobre **Bitcoin**. Cava sostiene que "han matado a Bitcoin seis veces" y otras tantas lo han resucitado, siempre con la misma pauta: al final de la caída se publica una "noticia aterradora" que provoca ventas de pánico de los particulares, liquidaciones forzosas de los apalancados y ventas de los mineros. Esta vez la noticia es la **computación cuántica** (divulgada por la **NSA**). Busca el suelo en la zona de **40.000-31.000** y espera un último tramo bajista, pero mantiene la tendencia alcista a medio y largo plazo: **128.000** a finales de 2027 y **150.000** en mayo de 2028, su versión de "la vela de Dios". Ve además un viento de cola en la apertura de los planes de jubilación estadounidenses a las criptomonedas.
+
+**Puntos clave:**
+
+- **Cómo "matan" a Bitcoin:** lo ha visto en 2017, 2020, mayo de 2022 y ahora, en 2026. Noticia aterradora difundida por los "grandes actores" con influencia en medios y redes → pánico de los particulares → ventas forzadas de los apalancados → venta de los mineros. Ahora: computación cuántica y NSA, "pánico extremo"; hasta "Transmedia" ha tenido que aportar garantías por sus préstamos con colateral en Bitcoin, y los mineros venden. **A señalar:** el nombre de la empresa no se entiende bien en el transcript ("Transmedia"). "Ya han matado a Bitcoin. ¿Qué falta ahora? El suelo."
+- **Su método para el suelo:** la acción del precio suele llevar la cotización "al origen de la última onda al alza para que capitule el 90% de los que compraron", o a una "brecha de valor" (una vela verde muy amplia, donde "ha entrado dinero"). En esa zona busca una figura de agotamiento, más la noticia aterradora, pánico de particulares ("Bitcoin es un timo"), desapalancamiento y venta de mineros.
+  - **2017-2018:** de ~2.000 (julio de 2017) a ~20.000 (diciembre de 2017); objetivo de caída en 3.000-2.000; suelo entre 3.000 y 2.000 tras la noticia del *hackeo* de bolsas de criptomonedas y regulación más dura. Habla de suelos crecientes "2.000-2.768". Caída desde máximos: **84%**.
+  - **2021-2022:** máximo de **70.000** en noviembre de 2021; caída hasta la brecha de valor de **15.000**, con la excusa del endurecimiento monetario. Caída: **78%**.
+  - **2026:** de 15.000 subió a **128.000**, donde "han dibujado un techo". Objetivo de suelo: **40.000-31.000**. Caída actual desde los máximos de "finales de 2025, comienzo de 2026": **67,5%**. Si la caída final se queda **por debajo del 72%**, lo leerá como señal de que la tendencia alcista subyacente sigue en vigor (cada gran caída menor que la anterior).
+  - **Cifra a señalar:** un 67,5% desde 128.000 sitúa a Bitcoin en torno a **41.600**. `fred_data.csv` lo daba en **59.750** el 2 de diciembre (último dato disponible), así que implicaría una caída de ~30% en una semana que el fichero no permite comprobar.
+- **Su entrada:** "no voy a ser el primero que entre en la cantina, porque al primero que entra le disparan". Espera un tramo al alza seguido de un lateral (como en la subida anterior) y busca entrar en la corrección posterior con su sistema y *stop*. No declara posición actual en Bitcoin.
+- **El motor:** siguiendo a Michael Saylor, Bitcoin es "el activo más sensible a la liquidez": cuando la liquidez se contrae, se vende para obtenerla. "La degradación monetaria y la liquidez son las variables fundamentales" de su subida. Techos y suelos crecientes con gran volatilidad.
+- **La "magnífica noticia":** el **Departamento de Trabajo** de EE. UU. ha cambiado la normativa de las cuentas de jubilación de los empleados para permitir invertir en criptomonedas. Serían compras periódicas "cada dos semanas" y sin ventas de pánico forzadas. Calcula **200.000-300.000 millones**, y **600.000 millones** "en el escenario más favorable", aunque reconoce que "sinceramente no lo sé". Con poca oferta en circulación porque "las ballenas no venden", lo ve como viento de cola.
+- **Calendario 2027-2029:**
+  - Falta "un tramo a la baja" que barra a los que compraron en la zona de 40.000.
+  - Después, subida "lenta, constante" que se acelerará en el **segundo trimestre de 2027**, cuando "la liquidez se habrá incrementado".
+  - **128.000** a finales de 2027 y **150.000** en mayo de 2028.
+  - Riesgo: las presidenciales de **noviembre de 2028**. Si ganan los demócratas, "sería desfavorable para las criptomonedas" y Bitcoin podría hacer un mínimo antes de ir "camino de los máximos históricos". **A señalar:** dice "2019" cuando enumera los años y se refiere a 2029.
+  - **A señalar:** al principio dice que "no ha abandonado" su objetivo de **125.000** y que "lo ha subido", pero luego da 128.000 (fin de 2027) y 150.000 (mayo de 2028) sin decir cuál es el nuevo objetivo.
+
+**Activos mencionados:** Bitcoin (máximo de 128.000; caída del 67,5%; suelo en 40.000-31.000; umbral de caída del 72%; objetivos de 128.000 a finales de 2027 y 150.000 en mayo de 2028), mineros de Bitcoin, cuentas de jubilación de EE. UU. (200.000-600.000 millones potenciales).
+
+**Tono:** bajista a corto plazo (falta un último tramo a la baja) y alcista a medio y largo plazo, ligado a una inyección de liquidez en 2027.
+
+**Nota cruzada:** mantiene el calendario de [[2026-11-30-JoseLuisCava]] (suelo de la bolsa, Bitcoin y el oro en el primer o segundo trimestre de 2027, ligado a la liquidez) y la idea de [[2026-11-30-JoseLuisCava-sXjSwEdgt5A]] de Bitcoin como indicador adelantado de la liquidez. Al día siguiente ([[2026-12-10-JoseLuisCava]]) sitúa la inyección de liquidez tras el segundo trimestre de 2027, una vez la inflación llegue al 2%.
+
+**Contraste con otros canales:** George Gammon ([[2026-12-08-GeorgeGammon]]) cita la misma semana la noticia de que Anthropic bloquea a Claude para que no rompa códigos criptográficos, y comenta que la NSA "lee el mismo guion" que las tecnológicas, aunque no lo relaciona con Bitcoin.
