@@ -1,0 +1,812 @@
+La NSA acaba de emitir una advertencia
+sobre la encriptación con IA y Bitcoin
+perdió más del 14%en una sola noche. Y
+no fue solo la NSA. Ocho de las empresas
+tecnológicas más grandes del mundo,
+Apple, Google, Microsoft, OpenAI, todas
+firmaron una declaración conjunta
+pidiendo a todos migrar a la
+criptografía poscuántica lo antes
+posible. Entonces, ¿es este el fin de
+Bitcoin?¿Deberías entrar en pánico ahora
+mismo?¿Deberías estar vendiendo ahora
+como te dice el mercado, o deberías
+mantener tus activos?¿Deberías estar
+comprando? Esto importa tanto si posees
+Bitcoin como si no, porque si tienes una
+cuenta bancaria, una cuenta de inversión
+o cualquier cosa en línea, todo funciona
+con las mismas matemáticas. Y luego
+vimos a un importante director ejecutivo
+tecnológico, quien dijo en X, cito: "
+asuman que todo lo que usa RSA o
+criptografía de curva elíptica está en
+riesgo". Para la mañana, vimos cómo
+desaparecieron más de 200 mil millones.
+Pero esto es lo extraño del asunto. La
+NSA nunca mencionó a Bitcoin. Tampoco
+ninguna de esas compañías tecnológicas.
+Entonces, ¿por qué Bitcoin fue el
+primero en verse afectado? Así que en
+este video quiero mostrarles lo que
+realmente está sucediendo. Quiero
+mostrarles lo que se dijo realmente.
+Quiero mostrarles qué es lo que es
+realmente vulnerable. Quiero mostrarles
+qué es vulnerable en línea en Bitcoin y
+quiero mostrarles tres señales que estoy
+observando antes de considerar vender
+por pánico. ¿Están listos? Vamos allá.
+Muy bien, profundicemos directamente
+aquí. Abordemos lo que está ocurriendo.
+Parece una situación de emergencia y,
+como estoy en la Costa Oeste, me
+desperté 3 horas más tarde que el resto
+del mundo para ver el pánico.
+Mensajes de amigos y colegas, llamadas
+de margen, cuentas siendo liquidadas, ¿
+deberían vender porque la IA va a acabar
+con todos y aparentemente también con
+Bitcoin, no?
+Bueno, ¿qué pasó? Vayamos directo al
+grano. Si miran mi pantalla aquí un
+momento, verán un par de cosas. Número
+uno, la NSA, estamos hablando de la
+Agencia de Seguridad Nacional. No
+estamos hablando de, ya saben, una
+cuenta anónima cualquiera. La Agencia de
+Seguridad Nacional publicó una
+declaración conjunta, como pueden ver
+aquí, con estas diferentes agencias de
+inteligencia, y básicamente dijeron que
+informaron a los operadores de sistemas
+de seguridad nacional. Nuevamente, están
+advirtiendo a las personas que manejan
+la seguridad nacional. Es decir, redes,
+bases de datos y cosas por el estilo.
+Así que, si eres un operador de sistemas
+de seguridad nacional, necesitas actuar
+rápido, prepararte y migrar a la
+criptografía poscuántica.
+Y dijeron: oigan, miren, vimos cosas en
+laboratorios de IA. Los laboratorios de
+IA han estado resolviendo problemas
+matemáticos que no creíamos que pudieran
+resolver. Nos revelaron eso a nosotros.
+Y por eso las cosas están avanzando más
+rápido de lo que pensábamos. Y, saben,
+ustedes son trabajadores del gobierno y
+sé que se mueven muy, muy lento, así que
+mejor apresúrense.
+Es importante entender exactamente lo
+que se dijo, ¿de acuerdo? Tenemos que
+entender exactamente qué se dijo y qué
+no, para comprender lo que debemos hacer
+, ¿está bien? Así que, como inversores,
+el dinero se gana con la diferencia
+entre la percepción y la realidad.
+A esa diferencia de percepción la llamo
+el desajuste, ¿está bien? Y yo quiero el
+multiplicador del desajuste. Cuanto
+mayor sea ese desajuste, mejor es la
+oportunidad de ganar dinero. Entonces, ¿
+qué se dijo realmente y qué no se dijo?
+Muy bien, lo que dijeron, y a quién se
+lo dijeron, es a los operadores de los
+Sistemas de Seguridad Nacional del
+gobierno para acelerar la criptografía.
+Bien, luego vimos esta carta de las
+grandes tecnológicas. Ellos la firmaron
+conjuntamente. Así que, una declaración
+conjunta de Amazon, Anthropic, Apple,
+Cloudflare, Google, Microsoft, OpenAI,
+Oracle sobre qué? La transición a la
+criptografía poscuántica. Pero aquí está
+el detalle. Hemos estado oyendo hablar
+de cuántica bastante desde hace un
+tiempo.
+No tenemos computación cuántica. No la
+tenemos.
+Ahora es un "si llega" o un "cuándo". Me
+gusta decir, me gusta decir: "si es que
+la conseguimos". No tenemos computación
+cuántica.
+Y hay muchas razones para pensar que
+quizás nunca tengamos computación
+cuántica. Así que es un "si". Ahora,
+algunas personas dicen: "Mark, eso es
+una locura". "Es un cuándo". Está bien,
+entonces es un "cuándo". Pero no es como
+"¿cuándo la tendremos?". ¿Pero cuándo
+será eso?
+En algunas de las estimaciones más
+optimistas que puedo ver, es como una
+década.
+Entonces, lo que realmente está pasando
+, lo que parece impulsar esto, no es que
+la cuántica se haya acelerado. Lo que se
+están dando cuenta es que, ahora mismo,
+la IA representa una amenaza mayor que
+la cuántica. Esa es la causa para
+acelerar las cosas. Así que podemos ver
+aquí: apoyamos la guía emitida por el
+gobierno de EE. UU. Entonces, las
+grandes empresas tecnológicas dicen:
+estamos de acuerdo con el gobierno.
+Las organizaciones deberían migrar a los
+algoritmos del Instituto Nacional de
+Estándares y Tecnología, NIST, y a la
+criptografía poscuántica, PQC.
+Deberían migrar a esos estándares y
+acelerar, darse prisa. Como diciendo:
+hagamos esto ya, migremos lo antes
+posible.
+¿Por qué? Para que no sigamos viendo más
+hackeos ocurriendo. Así que todos
+deberían tomar esto un poco más en serio
+. Todos deberían seguir adelante. Ahora
+, cuando digo todos, ¿de qué estamos
+hablando aquí? Nadie dijo Bitcoin, ¿
+cierto?
+De lo que están hablando es de todo lo
+que esté en línea. Así que hablamos de
+cada sitio web y cada base de datos. Y
+miren, los hackeos no son nada nuevo.
+Sabemos que la NSA fue hackeada. Sabemos
+que Experian fue hackeada. Sabemos que
+Expedia, creo, fue hackeada. Sabemos que
+LastPass, el gestor de contraseñas, fue
+hackeado. Estos hackeos ocurren todo el
+tiempo. Casi cualquier sitio web, y eso
+solo se acelerará a medida que la IA
+despegue. Le dije a alguien, creo que
+hace una semana, que entendiera que toda
+su información personal y privada estará
+en línea.
+Como cada base de datos en la que está
+tu información será hackeada y terminará
+en línea. Así que ellos hablan de que
+cada sitio web debería ser actualizado.
+Quiero decir, tenemos sitios que no han
+sido construidos, ya sabes, fueron
+hechos por aficionados hace 10 años. Y
+ellos son vulnerables a esto. Entonces,
+aquí es donde las cosas realmente
+tomaron un giro. El CEO de Cloudflare.
+Cloudflare protege, no sé, una gran
+parte de internet. Yo los uso para
+ayudar a proteger mis dominios. Así que
+el CEO de Cloudflare entró a Twitter
+tarde el miércoles por la noche. Y aquí
+está la parte clave. Tarde el miércoles
+, cuando los mercados estaban cerrados,
+cuando nadie prestaba atención, y
+publicó algo vago. ¿A qué me refiero con
+publicar algo vago? Significa que dijo:
+"Oigan, algo malo va a pasar, pero no
+puedo decirles qué es". Echemos un
+vistazo. Dijo: no ignoren esto.
+No lo subestimen. Dice: ayer recibimos
+información sobre algo. ¿Sobre qué les
+informaron? No lo dice, solo que sobre
+algo. Es importante, pero no podemos
+darles detalles.
+A eso llamamos publicar de forma vaga.
+Es, es algo. No puedo decirles qué es. Y
+es un gran problema, pero no puedo
+decirles qué es. Pero es urgente pasar
+los sistemas cifrados a post-cuántico.
+Bien.
+Nuevamente, sistemas cifrados. Todo
+internet está cifrado. Tu teléfono está
+cifrado. Todo está cifrado. Los sitios
+que visitas, las bases de datos que usas
+, todas están cifradas. No están
+hablando de Bitcoin aquí, pero todo debe
+migrar a post-cuántico.
+Y dice aquí, quizás más apropiadamente
+llamado post-IA. Ya ven, esa es la
+cuestión. La IA es la que está
+descifrando estos códigos matemáticos.
+Todavía no tenemos tecnología cuántica.
+Eso pareció sumir a todo el mercado en
+una caída libre. Echen un vistazo a esto
+. Pueden ver el precio de Bitcoin
+desplomándose por completo. Estamos en
+algún punto del rango de los $ 50,000
+ahora mismo. Y miren esta vela roja aquí
+. Miren la cantidad de ventas que
+ocurrieron para causar que estos
+mercados se desplomaran.
+Y luego, si observamos esto, pongámoslo
+en perspectiva. Esta fue una de las
+cinco caídas diarias más profundas desde
+el colapso de FTX en 2022. Los grandes
+desplomes siempre ocurren en mercados
+bajistas cuando el mercado ya está lleno
+de miedo y todos están preocupados,
+haciendo que el mercado caiga aún más
+rápido. Todos están alerta y una sola
+mala noticia es suficiente para decir: "
+se acabó, fue la gota que derramó el
+vaso, me voy". Podemos ver que este es
+uno de los cinco movimientos más grandes
+desde 2022 y ocurrió justo aquí. Bien,
+analicemos qué es lo que realmente está
+pasando. Primero que nada, el pánico
+está en su punto máximo. El índice de
+miedo del mercado está en máximos
+históricos. Todo el mundo tiene miedo de
+que algo esté pasando. Estamos más
+sintonizados con el miedo que con la
+codicia. Por eso el pánico ya está en su
+máxima intensidad.
+La razón es, literalmente, acabo de
+hacer esta búsqueda en Google. Todos
+estos sitios web, Canadá advierte que
+algunos sitios públicos podrían
+desconectarse tras amenazas de IA.
+Noticias de ciberseguridad, brecha de IA
+en Canadá. College Board afectado por un
+posible ataque de IA.
+Se advierte que la IA está llegando a un
+punto de inflexión, ¿verdad?¿No fue hace
+unas semanas que los aviones de la FAA
+fueron puestos en tierra porque fueron
+hackeados? Carney dice que algunos datos
+canadienses han sido comprometidos.
+Agentes de IA están hackeando sistemas
+sin intervención humana. Estos son solo
+los primeros resultados que aparecieron
+. Está en todas las noticias. Es todo lo
+que vemos. Así que estamos realmente
+predispuestos a ello. El pánico está en
+su máxima intensidad. Así que no hace
+falta mucho. Pero aquí está el detalle.
+No mencionaron a Bitcoin y necesitamos
+entender qué está en riesgo y qué no.
+Entonces, ¿qué está en riesgo? Bueno,
+primero, la IA no encontró una forma de
+romper curvas elípticas en general.
+Lo que hizo fue encontrar una debilidad
+en curvas específicas.
+Quiero desglosar esto para ustedes y, de
+nuevo, lo haré muy fácil de entender.
+No tienen que ser unos expertos en
+ciencia de datos para entender esto.
+Ahora, siempre que recibas un dato, es
+muy importante que te preguntes, ¿de
+quién estoy recibiendo esta información
+?
+¿Qué prejuicios o motivos tiene esta
+persona?
+¿Y cuál es la diferencia entre lo que es
+un hecho y lo que es una opinión?
+Entonces, si recibimos información de
+Cloudflare, podríamos preguntar, bueno,
+¿quién en Cloudflare?
+¿Qué prejuicios o motivaciones tienen
+ellos? Bueno, podemos ver quién se
+beneficia más. Parece que Matthew Prince
+, el CEO, ya tenía una solución lista
+para usar.
+Así que, tan pronto como él, ya sabes,
+básicamente gritó fuego en un teatro
+lleno, por así decirlo, tan pronto como
+asustó a la manada, tan pronto como
+todos sintieron el máximo dolor y miedo
+, sale con una solución.
+Él dice aquí mismo, Cloudflare invirtió
+pronto para pasar al cifrado
+postcuántico.
+Pero aún nos queda trabajo por hacer.
+Nuestra fecha límite anterior para
+terminar era 2029, pero según nueva
+información, la cual no nos dice cuál es
+, la adelantamos a 2027 con el objetivo
+de los sistemas más críticos. Bien.
+Así que ahora tienen su propio producto
+, donde si quieres actualizar tu sitio
+web, tu dominio o tu base de datos a
+estándares postcuánticos, entonces solo
+podrías usar Cloudflare.
+Ahora, yo soy cliente de Cloudflare,
+pero parece que sus prejuicios o parece
+que sus incentivos podrían estar un poco
+fuera de lugar.
+Pero el giro aquí es que todo funciona
+con esto, todo el internet. Y si Bitcoin
+está en riesgo, creo que todo el
+internet está en riesgo. Bien,
+profundicemos porque esto se pone aún
+mejor. ¿Entonces de qué estamos hablando
+?
+Entonces el gobierno lanzó eso, ¿verdad
+? El gobierno lo empezó. Las otras
+compañías tecnológicas se unieron. Pero
+el gobierno dijo que salieron y dijeron
+que publicaron un segundo comunicado de
+prensa.
+Y básicamente dijeron que todo está bien
+.
+Disculpen por asustarlos. Disculpen por
+hacer entrar en pánico a la manada, por
+así decirlo, pero todo está bien. Dicen
+aquí mismo, nuestra evaluación actual en
+consulta con estas empresas tecnológicas
+es que los avances recientes en IA no
+presentan una amenaza inmediata o
+generalizada para la criptografía. Así
+que aquí está el punto.
+Lo que están diciendo es que la IA está
+avanzando. La IA es capaz de resolver
+problemas matemáticos que nos sorprende
+que pueda hacer.
+Y debido a eso, la tasa de avance y lo
+que está haciendo, en algún momento en
+el futuro, estará descifrando tipos de
+encriptación cada vez más avanzados.
+No nos dan una línea de tiempo. ¿Es esto
+en 100 años?¿Son 10 años?¿Son 5 años?
+Ellos no no dijeron eso. Entonces,
+obviamente, los más débiles son
+hackeados primero y luego los más
+fuertes a medida que adquiere más fuerza
+. Y lo que dicen es que esto no es una
+amenaza inmediata ni generalizada. Solo
+hay cierta criptografía que es
+vulnerable a esto. Y no es inmediato. Es
+decir, con el tiempo, esto es lo que
+sucederá. Y de nuevo, a lo largo de los
+años, en 5, 10, 20 años. Y por lo tanto
+, no hay una nueva fecha límite. No es
+que digan, oh, tienes que tener esto
+listo para la próxima semana. No,
+todavía estamos mirando hacia el 2030.
+Dicen que los plazos de migración
+existentes llegan hasta 2030 o más. Les
+voy a mostrar algunos puntos específicos
+porque incluso dijeron cosas sobre
+Bitcoin y si quieres comprar o posees
+Bitcoin, necesitas saber esto. Ahora,
+algunos nombres notables, Elon Musk
+salió y dijo que tu Bitcoin está seguro
+por ahora. Grok dijo que Bitcoin está
+seguro. Adam Back. Adam Back es parte
+del grupo original que trabajó con
+Satoshi para desarrollar Bitcoin. Él
+había estado trabajando en protocolos de
+cifrado mucho antes de Bitcoin. Así que
+él es una voz de la razón, una voz que
+yo respeto y que ustedes deberían
+respetar. Y dijo que la NSA no está
+implicando nada nuevo sobre 256.
+Entonces, SHA 256, SHA 256, les mostraré
+esto en un segundo.
+SHA 256 es el cifrado que utiliza la red
+Bitcoin.
+Entonces, lo que él dice es que no están
+implicando nada nuevo sobre SHA 256.
+Nunca lo recomendaron hace una década.
+Véase también nuestra evaluación actual
+. Entonces, lo que dice es que, en
+nuestra evaluación, hemos hablado con
+todas estas empresas tecnológicas y los
+avances recientes en IA no representan
+una amenaza inmediata y generalizada
+para esa criptografía. Así que el
+mercado está como exagerando esto. Ahora
+, esto es importante. Busqué esto.
+Pueden ir al sitio web y obtenerlo. La
+Agencia de Seguridad Nacional publicó
+esto. ¿De acuerdo? Entonces, este es el
+conjunto de algoritmos de seguridad
+nacional comercial 2.0 y las preguntas
+frecuentes sobre computación cuántica.
+Es un documento bastante largo. Pueden
+dárselo a su IA, hacer que lo revise si
+quieren, pero extraje un par de partes
+para ustedes. Es importante entender que
+recomiendan nuevamente que todos estos
+sistemas vulnerables, estos sitios web
+antiguos que fueron construidos y las
+bases de datos, migren a este cifrado
+post-cuántico o, ya saben, tipo post-IA
+.
+¿Qué recomiendan que se deba hacer?
+Hmm, es una pregunta muy interesante.
+Echemos un vistazo. Primero que nada,
+veamos la línea de tiempo. No es algo
+como, ¡oh Dios mío!,para mañana. Hablan
+de los requisitos de transición del año
+pasado. Entonces, ¿qué vamos a hacer
+para hacer la transición?
+Para enero de este próximo año, las
+nuevas adquisiciones de seguridad
+nacional deben, por lo general, apoyar
+estos nuevos estándares.
+Para diciembre de 2030, los equipos y
+servicios incompatibles deben, por lo
+general, ser retirados. Bien, así que si
+tienes tecnología vieja, sistemas de
+computación viejos o software antiguo
+que no puede pasar a una mejor forma de
+cifrado, entonces ya no deberías usarlos
+. Quiero decir, es algo obvio, ¿no? Mira
+qué tan serio es esto. Y esto no es algo
+nuevo. Esto es para el 2030. El 31 de
+diciembre de 2031, los algoritmos se
+vuelven obligatorios. Así que quieren
+que empieces a usar estos nuevos
+algoritmos post-cuánticos o post-IA de
+forma obligatoria para el 31 de
+diciembre de 2031. Así que estamos
+hablando de varios años a partir de
+ahora. Y existen exenciones específicas
+para esto. Por lo que no es una amenaza
+tan grande que todo tenga que estar ahí
+. Van a eximir algunos tipos de
+tecnología y software que no pueden
+adaptarse a eso. Y luego, el objetivo
+para 2035 es la resistencia cuántica
+completa en todos los sistemas de
+seguridad nacional. 2035.
+Estamos hablando de nueve años, ya sabes
+, ocho o nueve años a partir de ahora.
+Nueve años a partir de ahora. No estamos
+hablando de algo inmediato o
+generalizado. Es importante entender eso
+.
+Bien, ahora para entender si Bitcoin
+podría ser vulnerable. Así que ya
+entiendes que todo tipo de sitios web,
+bases de datos y software que se
+construyó hace mucho tiempo y tiene, ya
+sabes, formas débiles de cifrado, son
+vulnerables. Entendemos eso.
+Y sabemos que durante los próximos años
+, necesitamos aumentar el cifrado para
+hacerlos menos vulnerables. Entendemos
+eso. ¿Pero qué hay de Bitcoin en sí? Muy
+bien. Entonces, veamos eso. Bitcoin
+utiliza dos tipos de cifrado, y hay dos
+vulnerabilidades en Bitcoin que deberían
+preocuparnos. Bueno, no quiero decir
+preocuparnos, de las que deberíamos
+pensar, de las que deberíamos estar
+conscientes. Bien, ¿de qué estamos
+hablando? Número uno, tenemos dos
+diferentes. Tenemos SHA-256. Mencioné
+ese anteriormente. Eso es para la
+minería y las direcciones. ¿De acuerdo?
+Así que esto es básicamente la red.
+Tenemos Bitcoin, la red, y luego tenemos
+nuestras llaves que nos permiten enviar
+y recibir Bitcoin. Entonces, piensen en
+eso. La red, que es la base de datos, y
+luego las llaves. La red usa SHA-256, y
+las llaves usan esto para las firmas.
+Tienes una dirección pública a la que la
+gente puede enviar Bitcoin, o una llave
+privada que te permite enviarlo. Así es
+como funcionan. Ellas proveen exposición
+de seguridad y capacidad de
+actualización. Ambas codificaciones
+trabajan juntas, basadas en fundamentos
+matemáticos.
+Primero, la llave tiene un motor
+criptográfico dual. Uno es el SHA-256,
+esa es la red, ese es el hash. Y luego
+tenemos la llave.
+El SHA-256 asegura la red en sí misma.
+Eso incluye la minería, las direcciones
+y los bloques.
+El otro solo se encarga de firmar las
+transacciones. ¿De acuerdo? Cuando se
+creó, Satoshi eligió este algoritmo
+sobre el que la NSA quería que usara.
+Las curvas influenciadas por la NSA eran
+lo que le imponían, pero él decidió usar
+otra cosa.
+Hay mucha gente en línea diciendo que la
+NSA quería crear una puerta trasera, y
+la NSA ha pagado grandes multas por
+crear puertas traseras. Así que hay un
+precedente para eso. No pude encontrar
+pruebas de que la NSA intentara que
+Satoshi pusiera eso en Bitcoin, pero él
+no siguió la corriente. Eligió algo
+diferente; no es vulnerable ahora, pero
+podría serlo. Así que tenemos eso. Y no
+es susceptible a estas posibles puertas
+traseras. Está bien. Eso es respecto a
+las llaves. Tenemos la llave y tenemos
+la red. El asunto es que la forma en que
+funciona la llave es que al gastar desde
+tu billetera, expones la llave privada.
+Y con suficiente capacidad cuántica o
+quizás IA, alguien podría descifrarla.
+Quizás en el futuro. No sabemos cuándo.
+Seis años, ocho años, diez años, no lo
+sabemos. Pero esa es una vulnerabilidad
+. Sabemos que alrededor del 64%del
+Bitcoin actual podría ser vulnerable a
+eso en algún momento futuro.
+Pero la razón por la que el 64%no lo es
+, y por qué un tercio es vulnerable, es
+por las formas antiguas de seguridad de
+llaves.
+Hemos actualizado la seguridad de las
+llaves en el pasado y podemos seguir
+mejorándola.
+Las monedas antiguas, las de Satoshi,
+son una gran recompensa.
+Los hackers quieren acceder a esas
+monedas. Más de un millón de Bitcoin
+está ahí, expuesto al público,
+disponible para cualquiera.
+Si ves que esas monedas se mueven,
+podrías pensar que tenemos un problema.
+Pero hasta que esas monedas se muevan,
+esa es la mayor recompensa que existe, ¿
+verdad? Los hackers buscan recompensas.
+Esa es la mayor. Y está expuesta porque
+no se ha movido.
+Si alguien pudiera moverla a una
+billetera nueva, estaría protegida. ¿De
+acuerdo? Así que son estas direcciones
+heredadas las que están en riesgo. Las
+monedas de la era de Satoshi son las que
+están en riesgo. Ahora, de nuevo, están
+en riesgo porque no se han actualizado a
+la nueva billetera. Hemos cambiado las
+billeteras con el tiempo y podemos
+cambiarlas de nuevo. Ya existe una
+actualización de soft fork BIP 360 que
+ya se ha implementado. Por lo tanto, ya
+tenemos varias formas en las que estamos
+discutiendo mejorar la seguridad de esas
+claves.
+Pero lo que quiero que entiendan de esto
+es que lo que está expuesto aquí son
+potencialmente las claves.
+Significa que alguien podría hackear tu
+billetera y robar tu Bitcoin, pero no
+están hackeando la red. Esto sería muy
+similar a un ladrón de bancos que va y
+roba el banco donde está tu dinero, pero
+eso no significa que el sistema
+financiero de EE. UU. esté en riesgo. ¿
+Eso tiene sentido? El banco es hackeado
+, el banco es robado, pero no significa
+que el sistema del dólar desaparezca.
+Así que tu billetera individual podría
+ser vulnerada o robada, pero la red no
+se cae.
+Bien. Ahora, ¿qué tendría que pasar para
+eso? Eso sería el SHA-256 que sostiene
+la red.
+Y si eso sucediera, básicamente todo el
+hardware de minería no tendría valor,
+entonces la red Bitcoin se caería. Pero
+si eso sucede, si tenemos suficiente
+potencia de cómputo para romper el SHA-
+256, entonces básicamente todo lo demás
+desaparece, ¿verdad? Si puedes irrumpir
+en eso, entonces puedes irrumpir en todo
+lo demás. Ahora, la NSA, volviendo a la
+NSA, el documento de la NSA refuerza dos
+puntos importantes. Número uno, ya
+existen soluciones criptográficas
+resistentes a la computación cuántica,
+lo que significa que ya podemos pasar a
+soluciones para protegernos de estas
+amenazas cuánticas o de IA. Ya existen.
+Dos, la NSA no sabe cuándo existirá una
+computadora cuántica capaz de romper la
+criptografía de clave pública actual.
+Es un "si" o un "cuando". Como dije,
+mucha gente dice "si", como si alguna
+vez llegara a suceder. Y algunas
+personas, de nuevo, dicen "cuando"
+suceda. Pero de cualquier manera, la NSA
+ni siquiera sabe cuándo será eso. Así
+que está tan lejos que ni siquiera
+pueden establecer un marco de tiempo.
+Nunca han podido hacer que ningún tipo
+de tecnología cuántica funcione en el
+mundo real para darnos un marco de
+tiempo o referencia de que siquiera
+funcionaría. Y como dije, mucha gente
+piensa que nunca sucederá. Lo que esto
+significa para Bitcoin específicamente,
+la distinción crítica está entre los dos
+componentes criptográficos principales
+de Bitcoin. Número uno, mi clave, ¿cómo
+protejo mi Bitcoin para que no me lo
+roben?
+Y eso usa ECDSA, esa es la encriptación
+. Eso es una curva elíptica. Y lo que
+dicen es que eso podría ser vulnerable.
+En algún momento, la IA o la cuántica
+podrían romper eso, tal vez en el futuro
+. Eso es vulnerable, pero podemos
+cambiarlo. Podemos actualizarlo. Pero
+luego tenemos el SHA-256, que es el
+hashing de minería, y es
+comparativamente resistente,
+comparativamente. Es como si no
+tuviéramos alienígenas atacándonos. No
+sabemos cómo defendernos contra los
+alienígenas. No tenemos computadoras
+cuánticas. No lo sabemos con seguridad,
+pero creemos que la NSA cree que eso es
+resistente a la computación cuántica.
+Muy bien. Entonces, ¿en qué nos deja
+esto? Bueno, la discrepancia es que
+todos piensan que potencialmente, ya
+sabes, al ver esto y vender su Bitcoin,
+que la red de Bitcoin podría ser
+hackeada, podría ser derribada, la IA o
+la cuántica podrían interrumpirla. Así
+que esa es la percepción.
+La realidad es que, según el documento
+de la NSA, la realidad es que ese no es
+el caso en absoluto.
+La realidad es que la clave podría verse
+comprometida en el futuro si no se
+actualiza, pero como dice aquí mismo, ya
+hay soluciones disponibles.
+Y entonces hay una diferencia entre la
+percepción y la realidad, y es una gran
+diferencia que nos permite a ti y a mí,
+personas inteligentes que pueden ver más
+allá de los titulares, intervenir y
+aprovechar estas debilidades. Ahora, hay
+mucho más que puedo decir sobre cuánto
+se ha vendido y la capitulación en el
+mercado en este momento y cómo esto es
+realmente algo común en un año de
+elecciones de mitad de periodo.
+Normalmente establecemos el mínimo en el
+verano, pero luego hacemos un nuevo
+mínimo histórico en el cuarto trimestre
+, típicamente en diciembre, más o menos
+como ahora cuando se supone que debe
+suceder y esto es normal. Y puedo
+profundizar en todo eso. Puedo mostrarte
+los gráficos, los datos en cadena. Si
+quieres que haga ese video, déjalo en
+las notas a continuación. No voy a
+entrar en eso ahora mismo. Pero aquí hay
+tres cosas que estaría observando para
+cambiar de opinión, ¿de acuerdo?
+Y también solo quiero decir, escuchen
+esto, esto está afectando a todos los
+sitios web en línea, a todas las bases
+de datos, a todo el software.
+¿Qué pasa si todo software, toda base de
+datos y todo sitio web son hackeados,
+pero Bitcoin no?
+Se convierte en la red más valiosa del
+mundo.
+¿Qué sucede cuando todos los modelos de
+negocio son interrumpidos? La IA es muy
+disruptiva. Interrumpe los modelos de
+negocio, pero Bitcoin no resulta
+afectado. Se convierte en lo más valioso
+que existe. Así que, en un mundo de
+escasez o valor, la escasez ganará y
+Bitcoin será lo más escaso. Bien, hay
+tres cosas que estoy observando. Número
+uno, ver si el gobierno o algún
+laboratorio de IA nombra un algoritmo
+roto. No lo han hecho. Ningún algoritmo
+ha sido vulnerado. Lo que dicen es que
+la velocidad de las cosas aumenta, que
+esto podría pasar en el futuro y que
+deberíamos pensar en movernos ahora
+mientras podemos. Nada ha sido vulnerado
+.
+Por ahora no se ha nombrado nada.
+Si se menciona una curva específica o
+RSA, entonces quizás debamos
+preocuparnos.
+Número dos, si la ruta de actualización
+de Bitcoin se acelera. Nuevamente,
+tenemos múltiples formas de actualizar
+la red Bitcoin. Así que observemos eso.
+Estemos atentos a los debates en curso,
+a las propuestas que avanzan, como BIP
+360, que podemos aprovechar.
+También, veamos las declaraciones de
+grandes empresas como River y Coinbase.
+River, saludos a River, hacen una gran
+investigación. Yo los uso.
+Ellos emitieron un comunicado; Alex
+Leishman, el jefe de River, dijo que se
+mantienen flexibles.
+Tenemos cosas que podemos hacer ahora
+mismo para movernos rápido y asegurar
+todo si el riesgo se presenta. Así que
+son flexibles. Pueden actuar. Pueden
+hacer algo al respecto, ¿verdad? Es como
+decir: "Oye, escuché que alguien quiere
+entrar a mi casa". Déjame barricar la
+puerta y buscar un arma, ¿verdad? Si veo
+la amenaza, puedo protegerme de ella.
+Así que estén atentos a declaraciones de
+grandes custodios como River, Coinbase y
+similares. ¿Están aplicando parches
+públicos rápidos? Y en tercer lugar,
+finalmente, miren esto.
+Esta es la más importante.
+Vigilen las monedas. Vigilen las monedas
+de Satoshi, las billeteras de la era
+Satoshi. Vigilen esas monedas. Si
+empiezan a moverse, entonces deberíamos
+pensar si el algoritmo fue descifrado o
+las billeteras hackeadas, algo así.
+Porque esa es la mayor recompensa del
+mundo. Un millón de Bitcoin ahí
+expuestos en una red de código abierto,
+con tecnología antigua y seguridad de
+billetera vieja, donde cualquier hacker
+podría simplemente llevárselos. Así que
+tengan cuidado con eso.
+Espero que esto elimine un poco del
+sensacionalismo. Como dije, el CEO de
+Cloudflare fue quien inició esto y luego
+se retractó. Él borró su tuit.
+Así que lo publicó. Alborotó todo este
+avispero y luego eliminó el tuit que lo
+empezó todo. Y una vez que todos estaban
+alterados, introdujo la solución de
+producto de su empresa.
+Nunca dijeron que fuera Bitcoin. Están
+hablando de sitios web más antiguos con
+tipos de cifrado viejos que estarán en
+riesgo en algún momento. ¿Y por qué no
+actualizarlos cuando la mejora está
+disponible?¿Por qué no actualizar eso y
+protegerlo? Y permítanme cerrar con esto
+.
+Si está vendiendo su Bitcoin porque cree
+que en algún momento pueden hackearlo, y
+va a poner el dinero en un banco que
+protege con tecnología antigua y el
+apellido de soltera de su madre,
+pensando que eso no será hackeado,
+entonces debería pensarlo de nuevo.
+Ahora quiero mencionar rápidamente, un
+aviso, que tengo un evento en vivo
+próximamente, a principios de año, del 6
+al 8 de enero. Hablaremos sobre cómo
+usar activos como Bitcoin y convertirlos
+en activos generacionales que puedan
+seguir creciendo durante el resto de mi
+vida, la de mis hijos y la de mis nietos
+. Cómo podemos protegerlos, pero más
+importante aún, cómo usarlos en un
+sistema de ingeniería de riqueza. Y creo
+que Bitcoin es el mejor activo. Yo lo
+llamo el código de trucos, el mejor
+activo para permitirnos construir
+riqueza rápidamente, más rápido de lo
+que podríamos de otra forma, y asegurado
+por generaciones, sin importar lo que
+diga este FUD. Si quieren unirse a mí en
+vivo, serán tres días para construir su
+motor de riqueza. Es un taller. Les voy
+a dar las herramientas. Vamos a ir a
+salas de grupos. Será práctico y
+cambiará su 2027. Más importante aún,
+cambiará el rumbo de su vida. Pondré un
+enlace aquí abajo. Espero que vengan a
+verlo. En fin, ignoren el FUD, miren los
+datos, analicen los hechos y piensen
+bien en los matices que existen. Espero
+que eso los haga dormir un poco mejor
+por las noches. Y eso es todo por mi
+parte. Muy bien, por su éxito.
+Me despido.
