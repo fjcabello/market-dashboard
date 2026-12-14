@@ -27,3 +27,5 @@
 **Conflicto de interés:** posiciones propias en Grifols, NagaCorp y Wizz Air. Promociona Investing Pro con su código de descuento. Apoya las tesis en gestores (Gabriel Castro, Horos) que han pasado por su canal.
 
 **Nota cruzada:** en [[2026-11-29-LaPizarraDeAndres]] NagaCorp cotizaba a unos **2 HKD**, con modelos en 2,97-3,27, PER de 3,5 y EV/EBITDA de 2. Ahora está en 1,75 HKD, con PER de 3 y EV/EBITDA de 1,7. **Grifols no aparece con nombre en ese vídeo**, aunque aquí dice haberla comprado en él. Allí dejó una empresa "aún más especulativa" sin nombrar para comprarla fuera de cámara, y no consta si era Grifols. Entonces atribuyó la tesis de NagaCorp a "Gabriel", gestor de Gama y Sigma.
+
+**Nota cruzada (seguimiento):** en [[2026-12-13-LaPizarraDeAndres]] Wizz Air sube un 8% en un día con la caída del Brent y acumula un +28% desde mínimos. OHLA sube hasta un 25% intradía tras vender una filial.
