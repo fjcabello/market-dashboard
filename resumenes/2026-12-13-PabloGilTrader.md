@@ -9,3 +9,5 @@
 **Activos mencionados:** ninguno cotizado (inmuebles en Hungría y Polonia durante la crisis financiera, en general).
 
 **Tono:** neutro y prudente; aviso sobre el riesgo de liquidez en la inversión inmobiliaria.
+
+**Nota cruzada (posterior):** la serie sigue en [[2026-12-14-PabloGilTrader]], donde el invitado describe el perfil de cliente para su modelo de inversión (300.000-400.000 € de ahorros y un 50% de financiación).

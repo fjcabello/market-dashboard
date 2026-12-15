@@ -9,3 +9,5 @@
 **Tono:** bajista (crisis de liquidez).
 
 **Nota cruzada:** la cifra de deuda a renovar en 2027 es coherente con el "vencimiento medio de 5,9 años" y el "grueso en 2027" de [[2026-11-23-JoseLuisCava]]. **A señalar:** allí 5,9 eran años, aquí son billones de dólares. La idea de que el Gobierno y la IA absorben la liquidez ya estaba en [[2026-11-19-JoseLuisCava]].
+
+**Nota cruzada (posterior):** la frase "los hiperescaladores se han quedado sin dinero" vuelve en el clip [[2026-12-14-JoseLuisCava-SSGP5IFFmSI]], ahora ligada a que "los bancos ya no se fían ni de los grandes hiperescaladores".

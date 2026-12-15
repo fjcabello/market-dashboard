@@ -20,3 +20,5 @@
 **Activos mencionados:** ninguno concreto; renta fija en general (bonos corporativos, de alto rendimiento, ligados a la inflación, fondos con vencimiento objetivo) y la plataforma Mintos.
 
 **Tono:** neutro y didáctico, con un mensaje de prudencia sobre los riesgos de la renta fija. Ver también el clip del mismo día [[2026-12-13-PabloGilTrader]], sobre la falta de liquidez en las crisis.
+
+**Nota cruzada (posterior):** el clip [[2026-12-14-PabloGilTrader-ruC6ImlH9u0]] recorta de este vídeo el ejemplo del bono comprado a 950 € o a 1.050 €.
