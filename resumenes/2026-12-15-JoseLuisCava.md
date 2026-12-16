@@ -25,3 +25,5 @@
 **Nota cruzada:** matiza [[2026-12-14-JoseLuisCava]], donde concluía que las bolsas "obviamente no" han hecho suelo mientras Warsh siga subiendo. Hoy mantiene que no hay suelo verdadero, pero espera un rebote navideño previo. La crisis de liquidez por los vencimientos de deuda y la IA es la de [[2026-12-11-JoseLuisCava]]. En [[2026-12-10-JoseLuisCava]] esperaba la caída tras el vencimiento de opciones del 16 de diciembre.
 
 **Contraste con otros canales:** el mismo día, George Gammon ([[2026-12-15-GeorgeGammon]]) da el DXY por encima de **105** (brevemente sobre 106). Gammon ve un dólar al alza que obliga a los bancos centrales a vender oro y teme que llegue a 110-115; Cava espera que la resistencia de 107 frene el dólar a corto plazo aunque la tendencia siga siendo alcista.
+
+**Seguimiento:** en [[2026-12-16-JoseLuisCava]] va más allá con el dólar: plantea un posible techo en 107, con intervención de varios bancos centrales, y un suelo cercano en el oro tras la venta del Banco Central de Australia. Habla de una "corrección transitoria" hasta que inyecten liquidez, en un plazo de 3-4 meses.

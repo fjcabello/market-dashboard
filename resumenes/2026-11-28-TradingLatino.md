@@ -39,3 +39,5 @@
 **Nota cruzada:** cierra la flecha alcista hacia 63.000 del directo del 25 ([[2026-11-26-TradingLatino]]), que el canal reemite como clip el mismo día ([[2026-11-28-TradingLatino-yZtdeqhsWSo]]). El clip [[2026-11-28-TradingLatino-bWfixY5OLQc]] repite el plan de cierre del largo en 77.000.
 
 **Contraste con otros canales:** George Gammon ([[2026-11-27-GeorgeGammon]]) recomienda a Kenny McElroy, al que presenta como "el hombre de Kiyosaki" en el sector inmobiliario, y no ve el *buy and hold* de Bitcoin ni de oro como protección, mientras que Merino llama "estafa" a *Padre rico, padre pobre* y sigue comprando Bitcoin en semanal.
+
+**Seguimiento:** en el directo del 15 de diciembre ([[2026-12-16-TradingLatino]]), con Bitcoin en ~43.500-45.000, Merino dice haber comprado más en torno a 45.000 y haber promediado el largo de futuros de 76.772 a 59.307.
