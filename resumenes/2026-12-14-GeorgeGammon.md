@@ -1,0 +1,24 @@
+# 2026-12-14 — GeorgeGammon
+
+**Tesis principal:** A partir de una entrevista de CNBC a un gestor de fondos de cobertura (no lo nombra) que habla de "La gran apuesta 2.0" para **2027** y compra **CDS** sobre aseguradoras de vida y empresas ligadas a la IA. Gammon sostiene que el crédito privado no es un problema aislado, sino una "pirámide invertida" de balances encadenados: centros de datos → fondos de crédito privado (Blue Owl) → gestoras (BlackRock, Blackstone) → aseguradoras de vida → sus asegurados. Esos activos ilíquidos se valoran a la par porque lo dice la gestora, no el mercado. Cuando haya que vender y aparezca el descubrimiento de precios ("del 100% del valor nominal a un 50%"), vendrá el efecto dominó. Espera "rescates por todas partes" en 2027.
+
+**Puntos clave:**
+
+- **La entrevista (CNBC):**
+  - Los activos de **nivel 3** (ilíquidos, difíciles de valorar) en manos de las **50** aseguradoras controladas por capital privado son "de 5 a 10 veces mayores" que en las otras **650** aseguradoras tradicionales. Las calificaciones privadas suponen un **25%** frente al **8%**. "Están abusando del sistema" y se trasladan a estados con regulación más laxa.
+  - Las aseguradoras son "los mayores compradores de crédito privado, incluidos los centros de datos".
+  - Anécdota: las aseguradoras no querían asegurar un centro de datos de **5.000 millones** por más de **500 millones** de exposición, pero sí lo financiaban en otra parte de su negocio al **8-9%**. Gammon lo traduce a una casa de 500.000 $ que la aseguradora solo cubre por 50.000: "¿qué te dice eso sobre el valor de la casa?". Cree que lo financian porque pueden mantenerlo en balance "por lo que el Finkmeister diga que vale".
+  - Reguladores: caso de **Triple Seven (777 Partners)** y del "imperio de Mark Walters", el acuerdo de **Brighthouse** que no se cerró la semana pasada porque el regulador no lo aprobó, y el regulador de **Bermudas** publicando datos por primera vez. Hay **1,5 billones** de reaseguros en "una industria de **10 billones**". La NAIC exigirá más capital por ciertos activos a partir de finales del año que viene. **A señalar:** el transcript no aclara a qué se refiere el "imperio de Mark Walters" ni su relación con 777.
+- **Artículo de CNBC:** el gestor llama a la situación "el hijo ilegítimo de 2008 y la burbuja puntocom". Las aseguradoras captan primas, deben un **3-4%** en pasivos y suben en la curva de riesgo hasta el crédito privado; Gammon lo compara con un modelo "tipo Tether". **777 Re**, reaseguradora de Bermudas, "acaba de quebrar en agosto" tras invertir en préstamos privados difíciles de vender. Las ventas forzadas por más exigencias de capital implicarían recortes del **30-40%**.
+- **Blue Owl / Stack:** Blue Owl archiva la venta de los centros de datos de **Stack Infrastructure** en Asia-Pacífico, valorados en **20.000-25.000 millones** con deuda. **BlackRock**, el interesado, había discutido rebajar su oferta. Para Gammon, BlackRock prefiere no "patear la lata" ni meter "este lodo tóxico" en su balance, y Blue Owl no puede vender por lo que vale de verdad sin que "el rey está desnudo". Hipótesis suya: si un activo marcado en 25.000 millones se vende por 5.000, todos revalorizarían el crédito privado y "la circulación de dinero y crédito se detiene casi de inmediato".
+- **"Finkmeister":** apodo para Larry Fink, a quien usa "solo como un ejemplo" del gestor que asegura que los activos valen el 100% del nominal.
+- **Rescates:** "¿crees que la administración Trump va a dejar quebrar a una gran aseguradora de vida o a un gran banco? Absolutamente no". Será "la ciudad de los rescates", "el rescate 3.0, 4.0", "como Oprah regalando coches".
+- **Escenario de crisis:** si se repiten la burbuja puntocom y la crisis financiera, el S&P 500 caería un **50%** y el Nasdaq "quizás un **80%**". El oro "probablemente bajaría aún más" y Bitcoin "sería aniquilado" a corto plazo. **A señalar:** la frase sobre el oro es ambigua; tal cual, implica que caería más que el S&P 500.
+
+**Activos mencionados:** aseguradoras de vida (CDS), crédito privado, Blue Owl, Stack Infrastructure (20.000-25.000 millones), BlackRock, Blackstone, 777 Partners / 777 Re, Brighthouse, centros de datos (ejemplo de 5.000 millones asegurado por 500), S&P 500 (−50% en el escenario de crisis), Nasdaq (−80%), oro, Bitcoin.
+
+**Tono:** muy bajista sobre el crédito privado, las aseguradoras y el riesgo sistémico. Espera rescates generalizados en 2027.
+
+**Conflicto de interés:** promociona su producto de pago **Rebel Capitalist Pro** (código QR) como forma de "vencer la inflación" sin exponerse a la caída. Dice haber probado las estrategias con su propio dinero.
+
+**Nota cruzada:** prolonga la tesis del "ciclo de crédito" de [[2026-12-10-GeorgeGammon]]. Al día siguiente, [[2026-12-15-GeorgeGammon]] pasa al dólar y a la venta de oro del banco central de Australia.

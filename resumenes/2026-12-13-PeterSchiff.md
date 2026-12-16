@@ -58,3 +58,5 @@
 **Tono:** muy bajista con la bolsa, el dólar, Bitcoin y Strategy, y con la economía estadounidense a medio plazo. Alcista con el oro, la plata y las mineras pese a la caída de la semana, que ve como oportunidad de compra. Muy beligerante en lo político, contra el Congreso republicano y contra Mamdani.
 
 **Nota cruzada:** en [[2026-12-10-PeterSchiff]], grabado tras la Fed, el oro subía hasta **+90 $** y cotizaba en **3.813-3.815**, Bitcoin estaba por encima de **50.000** y Schiff leía la subida como "ya descontada". Aquí ese rally del oro se ha borrado (-150 $ el jueves; ~3.733 al cierre de la semana) y Bitcoin ha vuelto a ~46.000-48.000, dentro de la banda de 40.000-50.000 que daba entonces. Ahora califica la subida de más dura de lo esperado. Los **50-75 pb** de subidas en 2027 que dice que descuenta el mercado encajan con el techo de ~**4,5%** que daba el día 10. Para otra lectura de la misma reunión, ver [[2026-12-13-LaPizarraDeAndres]] (dos subidas más esperadas en 2027).
+
+**Nota cruzada (posterior):** el fragmento sobre la ley de vehículos conectados (Prius a 34.000 $ frente a BYD a 12.000 $) se publica como clip aparte en [[2026-12-15-PeterSchiff]].

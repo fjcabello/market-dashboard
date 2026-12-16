@@ -29,3 +29,5 @@
 **Nota cruzada:** prolonga [[2026-12-10-JoseLuisCava]], donde esperaba la caída de la bolsa tras el vencimiento de opciones del 16 de diciembre y un giro de Warsh hacia el QE en el segundo trimestre de 2027. El clip del mismo día [[2026-12-14-JoseLuisCava-SSGP5IFFmSI]] trata de las primas de riesgo y de los hiperescaladores. La OPI de Anthropic salió a **83 $** según George Gammon ([[2026-11-19-GeorgeGammon]]); el plazo de 25 días que acaba hoy cuadra con esa fecha.
 
 **Contraste con otros canales:** el mismo día, Gregorio Hernández ([[2026-12-14-GregHernandez]]) dice a un suscriptor que "la bolsa está en máximos" y que está "alta, pero no cara"; Cava sostiene que las bolsas no han hecho suelo. Hernández pone a Anthropic como ejemplo de algo cuyo valor a dos años es "dificilísimo" de saber.
+
+**Nota cruzada (posterior):** en [[2026-12-15-JoseLuisCava]] mantiene que no hay "suelo verdadero" sin inyección de liquidez de la Fed o compras de acciones del Tesoro, pero espera antes un rebote de Navidad en bolsas y Bitcoin, y que "a partir de enero se vuelva a complicar".

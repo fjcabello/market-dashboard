@@ -34,3 +34,5 @@
 **Nota cruzada:** segundo vídeo del día, horas después de [[2026-12-10-GeorgeGammon-iiI0wOUUPOg]] (IPC y subida de la Fed), cuando el Dow iba en −900. La idea de Nvidia como "banco central" de la IA y la "financiación circular" vienen de [[2026-11-30-GeorgeGammon]] y [[2026-12-01-GeorgeGammon]].
 
 **Contraste con otros canales:** José Luis Cava ([[2026-12-10-JoseLuisCava]]) también prevé la inflación en el **2%** a finales del segundo trimestre de 2027, pero ese mismo día explica que el S&P 500 y el Nasdaq aguantan por el colchón del vencimiento de opciones del 16 de diciembre y que la caída llegará después. Cava ve el oro alcista con soporte en **3.500**, mientras Gammon solo constata que "se desploma de nuevo" (−2%) en la sesión.
+
+**Nota cruzada (posterior):** en [[2026-12-15-GeorgeGammon]] vuelve a Australia: el RBA vende oro por primera vez desde 1997 para defender el dólar australiano, y Gammon menciona de nuevo el "colapso tipo GFC" de su vivienda. La tesis del ciclo de crédito sigue en [[2026-12-14-GeorgeGammon]] (crédito privado y aseguradoras de vida).
