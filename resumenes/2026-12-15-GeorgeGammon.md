@@ -28,3 +28,5 @@
 **Contraste con otros canales:** José Luis Cava ([[2026-12-15-JoseLuisCava]]), el mismo día, coincide en que la tendencia del dólar es alcista, pero ve una resistencia en **107** que podría frenarlo a corto plazo y dar aire a bolsas y Bitcoin. Cava mira con interés las mineras de oro (cociente GDX/oro) en vez de esperar ventas de oro de los bancos centrales.
 
 **Contraste posterior:** José Luis Cava ([[2026-12-16-JoseLuisCava]]) da la misma venta como el 46% de las reservas australianas entre septiembre y noviembre, ya terminada. La lee como señal contraria de suelo en el oro, con los precedentes del Reino Unido (1999-2002), Suiza (2000-2005) y España (2005-2007).
+
+**Seguimiento:** en [[2026-12-16-GeorgeGammon]] el DXY sube 90 pb en una sesión hasta casi **107** (de ~99 en tres meses), con el 2 años plano y el dólar-yen de vuelta en **162**. Gammon lo lee como aversión al riesgo y final del ciclo de crédito, no como diferencial de tipos.
