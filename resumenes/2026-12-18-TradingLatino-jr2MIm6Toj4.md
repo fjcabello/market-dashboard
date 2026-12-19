@@ -39,6 +39,6 @@
 
 **Contraste con datos:** `fred_data.csv` da Bitcoin en **45.379** el 17 de diciembre (43.989 el 16), algo por encima de los 44.666 que Merino cita a la hora del directo.
 
-**Nota cruzada:** prolonga [[2026-12-17-TradingLatino-FHHDJdh-WKE]]. El objetivo de 47.000 para el viernes 18 se quedó en un máximo de 46.527 el jueves, y Merino ya no espera alcanzarlo a tiempo. Los clips [[2026-12-18-TradingLatino]] y [[2026-12-18-TradingLatino-wF3u--pP7Dg]] son recortes del directo del 16.
+**Nota cruzada:** prolonga [[2026-12-17-TradingLatino-FHHDJdh-WKE]]. El objetivo de 47.000 para el viernes 18 se quedó en un máximo de 46.527 el jueves, y Merino ya no espera alcanzarlo a tiempo. Los clips [[2026-12-18-TradingLatino]] y [[2026-12-18-TradingLatino-wF3u--pP7Dg]] son recortes del directo del 16. En el directo siguiente ([[2026-12-19-TradingLatino-kd6iHcPOVQQ]]), Bitcoin tocó **47.293** el viernes y Merino dio la proyección por acertada. También reveló que la orden de compra del "mechazo" estaba en **43.833**, y el mínimo marcó 43.805.
 
 **Contraste con otros canales:** Raoul Pal ([[2026-12-17-RaoulPal]]) atribuye la caída cripto al riesgo cuántico y espera que esté resuelto para marzo. Merino niega que el riesgo cuántico sea un problema para Bitcoin. Mark Moss ([[2026-12-17-MarkMoss]]) también ve la caída de Bitcoin y Nvidia como oportunidad de compra, pero desaconseja intentar adivinar los tiempos del mercado.

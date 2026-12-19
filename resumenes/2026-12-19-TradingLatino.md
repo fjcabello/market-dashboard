@@ -1,0 +1,3 @@
+# 2026-12-19 — TradingLatino
+
+**Clip corto sin contenido de mercado nuevo:** 16 líneas en las que Jaime Merino dice que le gusta que el mercado "caiga bien", porque así "podemos definir cuánto vamos a ganar y en menor tiempo". No le serviría que Bitcoin tardara un año en caer a "40.000 dólares por, bueno, **45.000** que es donde está". Está aquí "porque Bitcoin es volátil" y, si se reparte el dinero y se invierte "de forma correcta", duda "mucho que vaya a perder". El precio de 45.000 apunta a un recorte de un directo anterior al del 18 de diciembre. Para el contenido de mercado del día, ver el directo del 18 de diciembre en [[2026-12-19-TradingLatino-kd6iHcPOVQQ]].
