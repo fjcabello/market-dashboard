@@ -1,0 +1,5 @@
+# 2026-12-19 — PabloGilTrader
+
+**Clip didáctico sin contenido de mercado:** 31 líneas sobre el riesgo de reinversión y la escalera de vencimientos en renta fija, sin previsiones, niveles ni activos concretos. Sigue la serie sobre bonos de [[2026-12-15-PabloGilTrader]], [[2026-12-16-PabloGilTrader]], [[2026-12-17-PabloGilTrader]] y [[2026-12-18-PabloGilTrader]]. Para el último contenido de mercados con sustancia del canal, ver [[2026-11-22-PabloGilTrader--oKt4VaiEMM]].
+
+**Resumen:** con **10.000 €** al **4%** se cobran **400 €** el primer año. Si al renovar la mejor rentabilidad disponible es del **2%**, el segundo año se cobran **200 €**: "sigues teniendo el mismo capital, pero el ingreso con el que contabas se ha reducido a la mitad". Una solución es repartir los vencimientos: **30.000 €** a partes iguales en tres bonos a 1, 2 y 3 años devuelven **10.000 €** de capital cada año (la escalera de vencimientos), así que "no te juegas la renovación de todo tu capital a los tipos que haya en una sola fecha". Advierte del límite: si los tres bonos son del mismo emisor y deja de pagar, repartir las fechas "te va a servir de muy poco".
