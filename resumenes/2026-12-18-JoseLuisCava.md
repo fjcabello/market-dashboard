@@ -1,3 +1,5 @@
 # 2026-12-18 — JoseLuisCava
 
 **Avance sin contenido de mercado:** 16 líneas con las preguntas de un vídeo, sin respuestas, cifras ni niveles: "¿Quién miente? ¿Quién dice la verdad? El S&P 500, Bitcoin." "¿Bitcoin va a desaparecer?" Los ciberataques y la vulnerabilidad del cifrado, la amenaza de la IA al ecosistema cripto, que "Xi Jinping tiene la liquidez, pero no quiere inyectarla en el sistema", por qué las empresas de IA quieren regulación y "la falta de liquidez" como clave de cuándo hará suelo la bolsa. Para el último vídeo del canal con tesis desarrollada (suelo del S&P 500 y Bitcoin ligado al techo del dólar), ver [[2026-12-17-JoseLuisCava]]. La tesis de la crisis de liquidez está en [[2026-12-15-JoseLuisCava]]. El fragmento sobre la liquidez se publica al día siguiente como clip en [[2026-12-19-JoseLuisCava]].
+
+**Nota cruzada:** el fragmento de "¿quién miente?" se publica como clip en [[2026-12-20-JoseLuisCava]]: el mentiroso sería la bolsa, cuyo rebote atribuye a flujos de opciones.

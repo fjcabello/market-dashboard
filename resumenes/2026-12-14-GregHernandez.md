@@ -36,3 +36,5 @@
 **Tono:** alcista a largo plazo ("la próxima década va a ser alcista"), con el mensaje de que la clave es la psicología y no los cálculos complicados.
 
 **Contraste con otros canales:** el mismo día, José Luis Cava ([[2026-12-14-JoseLuisCava]]) sostiene que las bolsas "obviamente no" han hecho suelo mientras la Fed siga subiendo tipos; Hernández habla de una bolsa "en máximos". En la misma línea de rechazo al catastrofismo de [[2026-10-17-GregHernandez]], donde veía probable una caída del 15-20% pero seguía siendo alcista para los próximos años.
+
+**Nota cruzada:** el avance [[2026-12-21-GregHernandez]] repite el tema y la introducción, pero con Indra en lugar de Anthropic como contraejemplo.

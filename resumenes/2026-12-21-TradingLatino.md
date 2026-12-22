@@ -1,0 +1,3 @@
+# 2026-12-21 — TradingLatino
+
+**Clip corto sin contenido de mercado:** 26 líneas de Jaime Merino sobre psicología del trading, sin activos ni niveles. "No me importa cuál es su estrategia": si alguien "compra en luna llena y vende en cuarto menguante" y gana dinero, "le cierra la boca al más experto analista". "En el mercado no gana dinero el más inteligente", sino quien sigue "el proceso con disciplina", y dice que él lo consigue, con modestia, "para un par de pupusas de queso con loroco". Para su último directo con niveles de Bitcoin (46.700 tras tocar 47.293 y compra llenada en 43.805), ver [[2026-12-19-TradingLatino-kd6iHcPOVQQ]].

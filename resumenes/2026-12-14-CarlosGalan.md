@@ -18,3 +18,5 @@
 **Conflicto de interés:** es cliente de Indexa desde 2016 y deja su enlace de "plan amigo" (primeros **15.000 €** sin comisión de gestión durante un año) en la descripción y en el comentario fijado. Dice conocer al equipo desde 2016.
 
 **Contraste con otros canales:** al día siguiente, Andrés ([[2026-12-15-LaPizarraDeAndres]]) también recomienda a los jóvenes un indexado automatizado y "olvidarse", pero pone MyInvestor como ejemplo.
+
+**Nota cruzada:** Unai Ansejo, cofundador de Indexa, debate con AZ Valor sobre gestión activa e indexada en [[2026-12-20-CarlosGalan]].
