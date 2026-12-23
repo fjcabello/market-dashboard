@@ -1,0 +1,602 @@
+Hola, compañeros Rebel Capitals. Espero
+que estén bien. Tenemos grandes noticias
+sobre Nvidia.
+Acaban de recibir una rebaja de
+calificación, lo cual puede parecer que
+solo afecta a Nvidia, pero hay mucho más
+detrás. Mucho más.
+Vamos a analizarlo y les diré
+exactamente a qué me refiero. Vamos a
+conectar algunos puntos.
+Y creo que esto nos muestra o nos
+mostrará cuánto riesgo sistémico existe
+realmente en el sistema ahora mismo y
+cómo las probabilidades están cambiando
+muy rápido, indicando que esta reciente
+caída en el NASDAQ y el S&P 500
+terminará siendo un mercado bajista
+importante.
+Muy bien, vayamos a Zero Hedge para ver
+exactamente qué está pasando con esta
+rebaja de Nvidia.
+Luego, quiero volver a un artículo o una
+publicación de Substack que Michael Bur
+estaba compartiendo.
+No es de Michael Bur, sino de alguien a
+quien él sigue en Substack, porque esto
+nos ayudará a conectar los puntos.
+Y esto les revelará qué tan grande es
+realmente este problema.
+Bien, primero que nada, vayamos a Zero
+Hedge.
+S&P rebaja la calificación de Nvidia a
+doble A menos. Ahora, creo que la
+miniatura decía que esto es igual a 1999
+.
+Bueno, no sé sobre 1999, pero es
+exactamente igual a 2008.
+Ustedes recuerdan, lo vivieron. Saben
+que uno de los grandes problemas allí, o
+quizás vieron la película "The Big Short
+", es que S&P, Moody's y todas estas
+agencias de calificación tenían esta
+basura tóxica calificada como grado de
+inversión o tal vez incluso triple A, no
+lo sé.
+Pero es todo ese material de grado de
+inversión que no debería haber sido
+calificado como tal.
+Así que están muy lejos de estar al día
+.
+Y hacen esto porque no pueden, o sí
+pueden pero no quieren adelantarse,
+porque entonces los culparían de crear
+el desplome.
+Así que siempre llegan tarde, pero luego
+lo que sucede es que se ponen al día de
+repente y eso solo exacerba el problema
+inevitable. Entraremos en eso en un
+momento.
+Hace cuatro semanas, el 25 de noviembre
+, dijimos que la rebaja era el resultado
+predeterminado después de que S&P
+pusiera a Nvidia bajo vigilancia
+crediticia.
+Bueno, miren, eso era algo obvio.
+Y la razón por la que digo eso es porque
+vamos a este artículo que Michael Bur
+estaba difundiendo el otro día.
+Un artículo fantástico de Substack.
+Déjenme ir al principio para que podamos
+darle a esta persona el crédito que
+merece. Entonces, el Substack es
+Groundbreaker y este artículo analiza
+cómo el mercado está valorando
+erróneamente el auge de la IA. Y la
+conclusión aquí es que el mercado no lo
+está valorando mal.
+Son las agencias de calificación las que
+se equivocan. El mercado, en realidad,
+lo está valorando correctamente.
+Y lo que vemos ahora, y Nvidia es un
+ejemplo perfecto de esto, es que las
+agencias de calificación se están
+poniendo al día con los CDS, los swaps
+de incumplimiento crediticio.
+Así que bajemos a esta tabla de aquí.
+Esto es donde las agencias los tienen
+listados, digamos, ahora mismo.
+Entonces, Microsoft AAA. Bajemos a
+Nvidia aquí mismo.
+Pueden ver doble A, que es justo lo que
+leímos, pero acaban de bajarles la
+calificación a doble A menos.
+¿Pero dónde cotizan sus CDS? Triple B
+menos.
+Entonces, ven lo que está pasando aquí
+es que gradualmente nos movemos hacia mi
+derecha.
+No sé cómo lo ven ustedes en la pantalla
+aquí, pero estos CDS están actuando como
+un ancla o una fuerza gravitacional para
+que Moody's y S&P vuelvan a calificar el
+crédito.
+Pero seamos muy, muy claros aquí.
+Si tenemos que elegir entre uno de estos
+precios, digamos, o una de estas
+calificaciones crediticias que sea
+precisa, ¿con quién se van a quedar?
+¿Moody's y S&P o se van a quedar con el
+mercado?
+Porque el mercado, ellos están apostando
+dinero. Están apostando dinero real.
+Entonces, obviamente, nos quedaremos con
+el mercado siempre. Y el mercado no solo
+tiene a Nvidia en doble A menos.
+Como dije, el mercado los tiene
+cotizando en triple B menos.
+Y por cierto, eso fue
+eh, de vuelta en noviembre, creo.
+Entonces, si vamos a Trading View aquí
+mismo, pueden ver que los CDS de Nvidia
+vuelven a un máximo histórico de 142.
+Así que, no sé dónde estaba. Supongamos
+por un momento que estaba en 120 cuando
+se escribió este artículo, entonces eso
+significa que ya no están en triple B
+menos.
+Porque si están en triple B menos aquí o
+el equivalente basado en el precio del
+CDS, cuando pasamos de 120 a 142,
+obviamente eso efectivamente degrada su
+crédito.
+Así que, por curiosidad, disculpen,
+volvamos
+a Zero Hedge y bien, eso es lo que dicen
+. Regresemos aquí, ¿cuándo se escribió
+esto?
+Bien, esto fue el 20 de noviembre, así
+que podría no ser tan malo. Podría ser
+similar a cuando esto fue escrito. Pero
+aquí está el gran, gran, gran problema.
+Esto es aplicable a todos.
+Todos en el espacio, desde Microsoft
+hasta CoreWeave, SoftBank, Oracle y
+Amazon.
+Es, es, es todo el mundo.
+Y lo que deben entender, y por qué hay
+tanto riesgo sistémico aquí, es que una
+vez que entras en esta zona gris, de
+repente eres de alto rendimiento.
+Ahora, digamos que el mercado de alto
+rendimiento es de 1.5 billones. Y estoy
+lanzando números generales solo para el
+ejemplo, para que puedan entender el
+concepto.
+El grado de inversión, que es todo lo
+que está a mi izquierda, en blanco,
+desde AAA hasta triple B menos, es lo
+que llamamos IG, grado de inversión.
+Este mercado es mucho, mucho, mucho más
+grande.
+Así que digamos que esto es un billón o
+un billón y medio.
+Esto sería de 7 billones, tal vez hasta
+8 billones.
+Entonces, pueden ver el problema aquí
+muy rápidamente: si las agencias de
+calificación crediticia alcanzan a los
+CDS, lo cual inevitablemente harán. No
+es cuestión de si pasará, es solo
+cuestión de cuándo.
+Entonces, todas estas empresas, Nvidia,
+justo en el límite aquí. Nvidia, Amazon
+, Meta, quizás hasta Google, por loco
+que suene decir esto, podrían empezar a
+cotizar en alto rendimiento.
+Y si empiezan a cotizar en alto
+rendimiento, lo que esto hace es tomar,
+digamos, cinco, y de nuevo, son números
+generales solo para el ejemplo.
+Pero digamos que tienes un mercado de
+1.5 billones y tomas 500 mil millones en
+deuda y los metes de golpe en el mercado
+. ¿Qué creen que le hará eso a las tasas
+de interés?
+Las tasas de interés se dispararán.
+Se dispararán.
+¿Y entonces qué pasa con Nvidia, verdad
+?
+Digamos que ahora mismo su deuda cotiza
+al
+no sé, 7%.
+Bien, los bajan de categoría. Ahora, de
+repente, cotiza al 10%y eso hace
+explotar todo el mercado de alto
+rendimiento. Entonces cotiza aún más
+alto. Así que, si tienen que emitir
+deuda en algún momento, y por cierto,
+esto...esto haría explotar a CoreWeave,
+SoftBank, Oracle, todos ellos
+porque lo que pasaría es que, digamos
+que ahora mismo SoftBank y CoreWeave
+cotizan en grado de inversión, así que
+están al 14, 15%.
+Pero eso es sin esta avalancha de oferta
+proveniente de posibles bajas de
+calificación.
+Verán, si ya cotizan al 15%ahora mismo,
+metes a Oracle, metes a Nvidia en el
+mercado de alto rendimiento y boom, de
+repente ya estás cotizando al 20%.
+Porque así están las cosas. Si usted es
+un inversionista de alto rendimiento y
+bajan la calificación de Nvidia, primero
+que nada, no puede tocarla porque muchos
+de estos fondos de pensiones y fondos de
+deuda soberana, o mejor dicho, eh,
+fondos soberanos de inversión, tienen un
+mandato que les prohíbe invertir en alto
+rendimiento.
+Pero volvamos al ejemplo. Supongamos que
+usted es alguien que puede invertir en
+alto rendimiento y recibe a Nvidia aquí
+abajo. ¿Qué va a comprar?¿Va a comprar
+la deuda de Nvidia o va a comprar la
+deuda de Coreweave o SoftBank?
+Obviamente, va a comprar Nvidia. Eso
+significa que Coreweave al 15%ya no
+tiene compradores.
+Entonces, sus tasas de interés se
+disparan al 20%.
+Entonces, ve que el problema aquí es que
+si apenas pueden pagar el 15%, ¿qué pasa
+con el 20%?
+Están, están acabados. Están terminados
+.
+No pueden pagar tasas de interés del 20
+%para emitir más deuda, que es lo que
+probablemente tendrían que hacer.
+¿Entonces qué hacen?¿Emitir acciones?
+Digo, esto se convierte en un problema
+enorme, enorme. Y por cierto, ¿qué pasa
+con el crédito privado?
+Ya sabe, todas esas empresas en las que
+BlackRock ha invertido, todas las
+empresas de Blackstone, todas las
+empresas de Blue Owl, ¿verdad? Toda esa
+basura tóxica en la que invierten. Bueno
+, ¿dónde vive la mayor parte de eso?
+En alto rendimiento.
+Alto rendimiento, justo aquí, cariño.
+Entonces, vea, lo que sucede es que, si
+explotan todas estas empresas que están
+en alto rendimiento, bueno, eso hace
+explotar el balance de Blackstone, hace
+explotar el balance de BlackRock o Blue
+Owl, porque esas empresas son activos en
+sus balances que, ahora mismo,
+probablemente se cotizan a 100 centavos
+por dólar, o eso dicen.
+Pero si las tasas de interés se disparan
+en el alto rendimiento, eso obligará a
+muchas de esas empresas a ir a la
+quiebra, muchas de esas empresas que
+Blackstone le dice, o BlackRock, el "
+Finmeister" le dice que valen 100
+centavos por dólar. Usted se despierta
+mañana y esa empresa está en quiebra
+porque dependían del mercado de alto
+rendimiento que acaba de tener un...
+sería como el mercado de repos en 2019.
+¿Recuerda esa locura de los repos? Sería
+exactamente lo mismo pero en alto
+rendimiento.
+Así que simplemente tiene esta ola de
+quiebras y eso impactaría todos estos
+otros balances en el sistema financiero
+, estas entidades financieras.
+Este es un problema enorme.
+Un problema enorme. Y la razón por la
+que Nvidia es un asunto tan importante
+es porque si las agencias de
+calificación crediticia están dispuestas
+a rebajar a Nvidia, ¿no creen que
+estarían dispuestas a rebajar a Oracle a
+nivel de bono basura?
+Verán, ahora mismo siguen cotizando
+ligeramente por encima de basura con
+triple B menos, pero sus CDS dicen que
+no solo deberían estar en basura,
+deberían estar en el medio.
+Así que si Moody's o S&P están señalando
+que están dispuestos a rebajar a Nvidia
+, entonces también tienen que estar
+señalándole al mercado que probablemente
+rebajarán a todas estas otras compañías
+que podrían pasar a alto rendimiento, lo
+cual activaría ese tipo de círculo
+vicioso del que acabo de hablar.
+Volvamos al artículo de Zero Hedge.
+S&P Global Ratings rebajó a Nvidia a
+largo plazo. Sí, eso lo tenemos. Una
+perspectiva negativa, lo que significa
+que puede no haber terminado.
+en un escalón con una perspectiva
+negativa, lo que significa que puede no
+haber terminado.
+No sé cómo funciona eso. Asumo que ya se
+había hecho. Quizás me equivoque.
+La reciente revelación de la compañía
+sobre debilidad material y controles
+internos, incluyendo a la alta dirección
+. Miren, todo esto es basura.
+Todo esto es basura. ¿Qué es esto? Una
+declaración de S&P.
+Miren, todo esto es solo...
+lo que es, es una tapadera.
+Es una tapadera porque están mirando los
+CDS igual que nosotros y dicen: "Vaya,
+estamos atrasados". ¡Ay! Miren dónde
+está valorando el mercado su crédito o
+su deuda y estamos muy, muy, muy
+atrasados ". Y sabemos que el mercado
+sabe mucho mejor que nosotros. Así que
+tenemos que crear alguna razón para
+rebajarlos y así ponernos al día con el
+mercado, o de lo contrario pareceremos
+unos completos idiotas cuando todo se
+vaya al demonio, igual que en 2008.
+Entonces, tenemos que crear alguna razón
+para rebajarlos que sea un poco
+endulzada para asegurarnos de no
+provocar el colapso.
+Eso, eso es lo que está pasando aquí.
+Voy a traducir eso a un lenguaje real.
+Ese lenguaje debería parecer familiar ya
+que Nvidia escribió la mayor parte. Sí,
+ahí lo tienen. Simplemente están
+haciendo algo que tienen que hacer
+porque saben que todo está a punto de
+irse al demonio y no pueden ser
+sorprendidos desprevenidos como en 2008
+. Pero no pueden hacer que suene
+demasiado mal.
+Como que no pueden darte la realidad
+porque entonces también dirías:" Está
+bien, ¿por qué no los rebajaron antes de
+que empezara el caos?
+"Aquí tienen. Y aquí están los CDS de
+los que estamos hablando. Miren esto.
+Vas a pasar de 40 puntos básicos
+directamente a
+en realidad, ¿son 40 puntos básicos o es
+un 4%?
+Es
+H. No lo sé. Una acción subió más del 10
+%hoy, lo que incluye un 5%. Vale. La
+acción está recibiendo una paliza. Eso
+lo sabemos. Vale. Les pido disculpas,
+chicos. No lo sé. Ah, aquí vamos. Marcó
+un récord. 147 B. Eso son puntos básicos
+. Vale. Me estoy acostumbrando tanto a
+Cororeweave que pienso que podrían ser
+un 14%.
+Aún no es tan malo. Vale.
+Así que esto ha pasado de 40 puntos
+básicos hasta aquí, a un máximo intradía
+de 147.
+Quiero decir, eso es
+si eso no es una señal de alerta, no sé
+qué lo es.
+S&P recorta, los swaps se encogen de
+hombros. Sí, porque ya lo habían
+descontado.
+Quiero decir, los swaps simplemente
+miran la rebaja de S&P y dicen:" Bueno,
+¿qué te tomó tanto tiempo? ".
+Pero están hablando, estamos yendo y
+viniendo con muchas cosas en este
+artículo. Mira, están hablando del ex
+director financiero.
+Eh, estamos hablando de JP Morgan.
+Vale, muchas cosas. Quiero decir,
+miremos el precio de sus acciones y
+veamos qué está pasando hoy. Mi
+suposición es que está siendo aniquilado
+, pero veamos aquí.
+Pensé que lo tenía abierto.
+Una de las muchas cosas que tengo
+abiertas en mis pestañas. Supongo que no
+.
+Sí, quiero decir, hoy ha bajado un 4.64
+%.
+Mira, llega hasta aquí abajo.
+Recuerden, esto era Jensen mucho antes,
+bajó por debajo de Jensen y luego
+repuntó, lo cual hemos visto en el
+mercado, quizás un rally de Santa Claus
+.
+Y luego tuvimos esta vela, que es
+horrible.
+Y luego bajó hoy, como dije, un 4.65%
+en este momento.
+Y eso obviamente se debe a esa rebaja de
+calificación.
+Volvamos al artículo de Zero Hedge.
+Cómo perder el siguiente nivel.
+Bueno, ¿qué tal algo de honestidad e
+integridad por parte de las agencias de
+calificación?
+Podríamos bajar la calificación si
+determinamos los controles de
+exportación. Oh, esto probablemente sea
+de las agencias de calificación. Así que
+esto, sí, esto es de S&P enumerando tres
+formas en las que podrían rebajar la
+calificación. Mira, esto es de nuevo una
+cobertura total.
+Cobertura total. Lo que están haciendo
+aquí es decir que los volveremos a
+rebajar porque estamos muy atrasados
+respecto al mercado y estas son solo las
+excusas que les daremos de por qué los
+rebajaremos de nuevo en los próximos
+meses.
+Oh, y de hecho están hablando de la
+financiación circular. Guau, ya era hora
+.
+Nvidia emplea una política financiera
+más agresiva, incluyendo retornos
+materiales a los accionistas o apoyo
+crediticio para sus socios o clientes.
+Verán, esto es lo que me molesta.
+Esto, esto es lo que me molesta.
+Es como si hubiera estado diciendo esto
+desde hace más de seis meses.
+Yo, yo, yo podría haber estado diciendo
+esto desde hace un año.
+Y todo el mundo dice:" Oh, George, estás
+sembrando el miedo "."
+Como Pat en Saturday Night Live ".
+Solo eres fatalista.
+¿Por qué?¿Por qué dicen eso?
+Porque solo lo escuchan de George Gammon
+y todavía no lo han oído en los medios
+tradicionales. Todavía no lo habían
+escuchado en CNBC.
+Así que, como aún no lo han escuchado en
+CNBC, de repente es solo que George está
+usando clickbait.
+¿Y qué pasa 6 meses después?
+Oh, ¿quieren ver eso?
+Ahora, las agencias de calificación
+crediticia dicen lo mismo que George
+dijo hace seis meses.
+O, oh, ¿quieren ver eso? Ahora CNBC y
+Bloomberg están diciendo exactamente lo
+mismo que George dijo hace seis meses.
+Entonces, ¿es sembrar miedo o es solo
+predecir con precisión la realidad de la
+situación o lo que ocurrirá basándose en
+una sola cosa?
+Sentido común.
+Eso es todo.
+Eso es todo.
+Si yo o cualquiera de ustedes que me ve
+tiene un superpoder, ya sea con la
+enfermedad, ya sea con Rusia y Ucrania,
+ya sea ahora con hablar de fatalismo.
+Hablar de la tontería de la IA.
+Correcto, ese sketch de Saturday Night
+Live. Ahora Anthropic y Daario salen a
+hacer todo esto. Solo están tratando de
+construir un foso, ¿verdad? Quiero decir
+, puedes oler eso a una milla de
+distancia.
+Pero sea lo que sea, tú lo señalas con
+seis meses de antelación cuando ustedes
+probablemente reciben lo mismo de sus
+amigos y familiares que solo los llaman
+teóricos de la conspiración o, oh, solo
+eres un fatalista. bla, bla, bla. Eso
+nunca va a suceder. Y luego, cuando
+sucede 6 meses después, es como si
+dijeran:" Oh, sí ". Bueno, por supuesto
+que iba a pasar, eso era obvio.
+Por supuesto que todo iba a colapsar.
+Eso era obvio ahora porque lo escucho en
+CNBC todos los días. Es decir,
+simplemente
+increíble. Increíble.
+No puedo. Simplemente me cuesta entender
+el hecho de que la gente simplemente
+delegue su pensamiento a los medios
+tradicionales, incluso a los medios
+financieros tradicionales, incluso
+después de 2020,
+incluso después de Rusia y Ucrania,
+que la gente todavía delegue su
+pensamiento a los medios tradicionales.
+Es...es simplemente, ¿en qué punto se
+convierte en el síndrome de Estocolmo o
+como sea que se llame, donde te enamoras
+de la persona que te está metiendo en la
+cárcel?
+Es...es como, ¿qué tan lejos tiene que
+llegar la corriente principal con sus
+tonterías para que digas:" Oh, sí, sabes
+, necesito dejar de escucharlos y
+empezar a pensar por mí mismo "?
+Y aquí está el financiamiento circular
+del que hemos estado hablando en este
+canal desde hace un año.
+Supongo que ahora ya está bien hablar de
+eso. Y esa es otra cosa también.
+Una de las razones por las que los
+medios convencionales están tan
+atrasados es porque cuando yo, o ya
+sabes, otras personas también, no soy el
+único. Pero cuando la gente realmente
+usa el sentido común, empieza a hablar
+de esto, es algo
+tabú.
+Es como, sí, el mercado sigue subiendo.
+Realmente no queremos hablar de eso. Es
+solo que nos vamos a meter en problemas
+con nuestro jefe si hablamos de eso,
+porque el S&P 500 está en máximos
+históricos y simplemente no podemos.
+Todo el mundo lo sabe.
+Es como el emperador que va desnudo,
+pero simplemente todavía no puedes
+admitirlo.
+Tienes que dejar que esa gente allá
+afuera, como George Gammon y el capital
+rebelde, se muestren en la periferia.
+Tienes que dejar que hablen de ello. Y
+lo que dicen, todo el mundo lo sabe,
+pero simplemente todavía no puedes
+decirlo en voz alta.
+Y luego, cuando las cosas se ponen feas
+, entonces sí está bien decirlo en voz
+alta. Pero Dios no quiera que lo digas 6
+meses antes de tiempo.
+Es solo esta mentalidad de rebaño.
+Bienvenido al club, dice Meta. Nvidia
+ahora tiene la misma calificación y
+perspectiva de S&P que Meta. Y de nuevo
+, está bien, perfecto. ¿Pero y qué?
+Y mi punto aquí es que van a tener esta
+calificación crediticia durante dos
+semanas, porque si miras dónde la está
+valorando el mercado, sigue estando muy
+, muy, muy, muy, muy por debajo.
+Y las agencias de calificación
+crediticia van a tener que crear alguna
+razón que no cause pánico. En otras
+palabras, sin decir la verdad, para
+seguir rebajándolos o, de lo contrario,
+quedarán en ridículo.
+Va a ser 2008 2.0.
+Ahí lo tienen. Entonces, si quieren
+saber cuáles serán las calificaciones
+crediticias para los hiper-fracasos
+en los próximos 6 meses, la conclusión
+principal de este video: solo miren los
+CDS.
+Miren los CDS.
+Eso les dice todo lo que necesitan saber
+. Y luego lo que haces es volver y ver
+lo que los CDS te decían sobre el 2008.
+Y, de hecho, me encantaría volver atrás
+. De hecho, probablemente lo haré
+después de este video y veré lo que los
+CDS decían sobre Cisco y lo que decían
+sobre Amazon
+en 1999 y en el 2000.
+Supongo que el mercado tenía razón y
+estaba muy, muy, muy por delante de las
+agencias de calificación, lo que al
+final plantea la pregunta: ¿por qué
+tenemos estas agencias?
+¿Solo para engañar a la gente?
+Honestamente, es una pregunta legítima.
+¿Por qué las tenemos siquiera?
+El mercado te dice todo lo que necesitas
+saber.
+Y las agencias de calificación o van a
+estar en línea con el mercado o se van a
+quedar atrás.
+Entonces, ¿por qué las tenemos en
+absoluto?
+No deberíamos tenerlas.
+Muy bien, chicos. Disfruten el resto de
+su tarde. Felices fiestas a todos
+ustedes y asegurémonos de prestar
+atención a estas cosas, pero también
+disfrutemos de los amigos y de los
+familiares. Y con esa bomba, como
+siempre, asegúrense de defender la
+libertad y el libre mercado capitalista
+. Nos vemos en el próximo video.
