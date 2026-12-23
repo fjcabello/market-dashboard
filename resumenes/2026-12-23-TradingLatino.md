@@ -1,0 +1,29 @@
+# 2026-12-23 — TradingLatino
+
+**Tesis principal:** Directo grabado el **martes 22 de diciembre a las 21:00** (el fichero lleva fecha del 23), con Bitcoin en **47.410**. Jaime Merino celebra que se ha cumplido su proyección del viernes: el precio rebotó desde la zona de **42.000-44.000** y tocó unos **49.500** (49.626 en pantalla), dentro de la primera resistencia de **49.000-51.000** que había marcado, y de ahí retrocedió. Sigue alcista: en una hora ve un "te joden" (una falsa ruptura bajista que liquida a quien compró tarde) que debería tocar como máximo los **46.000** en las próximas 10-12 horas antes de volver a por los 50.000. En diario el objetivo sigue siendo **53.000-55.000**, el techo del lateral que proyectó hace 15 días.
+
+**Puntos clave:**
+
+- **Seguimiento de la proyección:** enseña un artículo del **16 de diciembre** que recoge su pronóstico (soporte en 42.000-43.000, primer objetivo en 49.000-51.000 y techo potencial en 53.000-55.000) y destaca que lo planteó con el precio en **44.751**. Según ese texto, Merino "compró más bitcoin al contado cerca de **45.000**" tras una caída hacia **43.500**. "Nuestras flechas están puestas desde antes."
+- **Bitcoin, una hora:** el precio formó un doble techo en 49.500 y lo que viene es el "te joden": "la gente que no entró en 44.000-45.000, en 49.000-50.000 la terminan convenciendo y allí la liquidan". Espera una entrada confirmada en largo "tipo 6 de la mañana". No ve operable el tramo bajista. A quien abra cortos le recuerda que el precio "ha subido más de lo que había caído".
+- **Bitcoin, cuatro horas:** por encima de las dos medias móviles, "a punto de confirmar cambio de tendencia alcista". Lo describe como una posible zona de acumulación de Wyckoff dentro de un lateral, aunque "la gente va a estar viendo" un banderín bajista.
+- **Gestión:** a quien ya va en verde en cripto (ETH, XRP, Solana) le recomienda "proteger y mantener". En el oro y en el corto del Nasdaq, no proteger, porque se mueven más despacio. Él no toma parciales: "yo sigo alcista desde la parte baja del rango". Tiene una posición en futuros que ya había explicado.
+- **Resto de flechas:** oro alcista ("no ha subido nada"), Solana **+1,22%**, XRP **+1,43%**, Bitcoin **+3,5%** y ETH **+8,80%** desde el último análisis. El Nasdaq es su único corto, "y qué bueno porque ha caído": "lo que estamos viendo es el inicio de una caída", o en el mejor caso un lateral cuya parte baja aún no se ha tocado.
+- **ETH:** "es más fácil duplicar el capital en ETH que en Bitcoin" a estas alturas. Compraría más si ETH baja a **900** "o abajito". La última vez compró en **1.555** y cree que el precio "anda por esa zona".
+- **Venta de Bitcoin a largo plazo:** "en el mensual yo no vendo". En semanal vende solo cuando aparece el patrón de salida, no en un precio fijado de antemano: "no digan yo voy a vender en medio millón". Recuerda la "trampa alcista del semanal", que proyectó para **90.000** y que "llegó como a **88.000**". Una referencia pública que cita dice que proyectó una caída a 43.000 y que Bitcoin perforó ese nivel el **5 de diciembre de 2026**. Su máximo proyectado para 2025 era **147.000**, y "de 120.000 para arriba" iba a vender (ver [[2026-12-22-TradingLatino]]).
+- **Monero:** "para abajo" en diario, en cuatro horas y en una hora (corto), con doble techo y doble pinbar, "para fin de año". Da soportes en "**3.49-3.68**". **Cifra dudosa:** en la misma sección un seguidor bromea con haber abierto un corto "en 390", así que parece referirse a 349-368. También critica que los exchanges regulados no hayan deslistado Monero por su privacidad.
+- **Nvidia:** según él, le faltan "unas 4 horas" de corrección en una hora "y luego para arriba", con la onda cinco por delante. Dice tener acciones compradas en **125** ("ayer estábamos en 140, creo"), sin apalancamiento, y la intención de venderlas en **200**.
+- **Palo Alto:** alcista en diario. La mejor entrada en una hora la ve hacia la apertura en **472-474** (o 475), un retroceso que cifra en un **4,75%** "sin apalancamiento" y "unos 20 dólares exactos". **Cifras dudosas:** 20 dólares sobre un nivel de ~475 son un ~4,2%, no un 4,75%, y no da el precio actual.
+- **Oro:** recuerda que el mismo patrón que ve en Palo Alto lo tenía el oro en **3.500**, y que entonces dijo que rompería con fuerza.
+
+**Activos mencionados:** Bitcoin (47.410; techo 49.500-49.626; resistencia 49.000-51.000; "te joden" hasta ~46.000; objetivo 53.000-55.000), ETH (compra bajo 900; última compra en 1.555), Solana, XRP, oro (patrón en 3.500), Nasdaq (corto), Monero (corto; soporte "3.49-3.68"), Nvidia (comprado en 125; objetivo 200), Palo Alto (entrada en 472-475).
+
+**Tono:** alcista en Bitcoin, ETH, Solana, XRP, oro, Nvidia y Palo Alto, y bajista en el Nasdaq y Monero.
+
+**Posición propia:** comprado en Bitcoin al contado (última compra cerca de 45.000) y con una posición en futuros, comprado en ETH (1.555) y en acciones de Nvidia (125), corto en el Nasdaq.
+
+**Contraste con datos:** `fred_data.csv` da Bitcoin en **45.490** el 22 de diciembre, por debajo de los 47.410 del directo (el CSV recoge un precio diario y no la hora del streaming). El oro está en **3.612** y el S&P 500 en **7.295**.
+
+**Nota cruzada:** confirma la proyección de [[2026-12-19-TradingLatino-kd6iHcPOVQQ]], donde Bitcoin estaba en 46.700 tras tocar 47.293 y con una compra llenada en 43.805. El clip [[2026-12-23-TradingLatino-kJYADl2KB9w]] recoge su reflexión sobre la responsabilidad del trader apalancado.
+
+**Contraste con otros canales:** George Gammon ([[2026-12-22-GeorgeGammon]]) ve en la rebaja de Nvidia a AA- un 2008 2.0 y espera un mercado bajista, frente al largo de Merino en Nvidia. José Luis Cava ([[2026-12-23-JoseLuisCava]]) también ve el suelo de Bitcoin cerca, pero espera una base más abajo, en **38.500**, antes de subir a 64.450.

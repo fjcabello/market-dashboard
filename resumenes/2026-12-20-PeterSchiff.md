@@ -46,3 +46,5 @@
 **Nota cruzada:** en [[2026-12-13-PeterSchiff]] el oro cerraba en ~**3.733**, Bitcoin en **46.000-48.000** dentro de la banda de **40.000-50.000** y el S&P caía un -3,2% en la semana. Aquí la bolsa rebota con fuerza (S&P +3⅓%), el oro vuelve a perder un 1,8% y Schiff mantiene la misma banda en Bitcoin, aunque ahora espera perder el soporte de 40.000. Repite la idea de que la Fed tendrá que girar ante "una grieta" en la economía, ahora concretada en la vivienda y el empleo de 2027.
 
 **Contraste con otros canales:** sobre el dólar, José Luis Cava ([[2026-12-17-JoseLuisCava]]) ligaba un techo del DXY en la zona de **107** a un suelo en bolsa y Bitcoin, y Raoul Pal ([[2026-12-17-RaoulPal]]) espera que vuelva por debajo de **100**. Schiff lo da por encima de 106, en máximos de cierre, y cree que colapsará a la larga. Sobre Bitcoin, Mark Moss ([[2026-12-17-MarkMoss]]) defiende no vender nunca y ve el desplome como oportunidad fiscal, mientras que Schiff recomienda venderlo antes de un tercer año negativo.
+
+**Nota cruzada posterior:** el clip [[2026-12-23-PeterSchiff]] repite sin novedades el "apocalipsis laboral" y la caída del 30% de la vivienda para 2027.

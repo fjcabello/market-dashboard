@@ -1,0 +1,3 @@
+# 2026-12-23 — TradingLatino (kJYADl2KB9w)
+
+**Clip corto sin contenido de mercado:** 19 líneas de Jaime Merino sobre la responsabilidad personal en el trading, sin activos ni niveles. "Yo no puedo gestionar el capital de nadie. Si alguien se mete a cien X", es su decisión. Respetar es incluso ver a alguien "en el suelo revolcado en estiércol" y no ayudarle "si no pide ayuda", aunque se queje de que "fue obra de Satanás". Solo cuando la persona pide ayuda "le está autorizando a alguien para que vaya y le ayude". Para su directo con niveles del mismo día, ver [[2026-12-23-TradingLatino]] (Bitcoin en 47.410, objetivo de 53.000-55.000).

@@ -23,3 +23,5 @@
 **Nota cruzada:** desarrolla la crisis de liquidez de [[2026-12-15-JoseLuisCava]] y el giro de la Fed que necesitaba el suelo del S&P 500 y de Bitcoin en [[2026-12-17-JoseLuisCava]]. En [[2026-12-19-JoseLuisCava]] decía que esa inyección "puede anticiparse", y aquí pone fecha a la apuesta: antes del 22 de enero. El clip [[2026-12-20-JoseLuisCava]], del vídeo "¿quién miente?", sostiene que el rebote de las bolsas se debe a flujos de opciones y no es fiable.
 
 **Contraste con otros canales:** Raoul Pal ([[2026-12-17-RaoulPal]]) también espera que la Fed vuelva a plantearse recortes en 2027, pero en un año "positivo" para los mercados, no tras un colapso previo.
+
+**Nota cruzada posterior:** en [[2026-12-22-JoseLuisCava]] enmarca esta apuesta en la hipótesis de una "crisis de liquidez diseñada" por la Fed para defender el dólar, y en [[2026-12-23-JoseLuisCava]] plantea un ciberataque a los depósitos bancarios como posible evento y ve un suelo de Bitcoin en torno a 38.500.

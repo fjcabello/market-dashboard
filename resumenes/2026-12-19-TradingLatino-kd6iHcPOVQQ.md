@@ -39,3 +39,5 @@
 **Nota cruzada:** cierra el seguimiento de [[2026-12-17-TradingLatino-FHHDJdh-WKE]] (proyección de 47.000 para el viernes) y [[2026-12-18-TradingLatino-jr2MIm6Toj4]] (donde la daba por improbable y ocultaba el nivel de la orden límite). El clip [[2026-12-19-TradingLatino]] recoge una reflexión breve sobre la volatilidad.
 
 **Contraste con otros canales:** George Gammon ([[2026-12-18-GeorgeGammon]]) dice haber estado corto en Bitcoin y ahora en efectivo, y cifra en un -21% la caída de Bitcoin del 10 de noviembre al 4 de diciembre. Merino sigue largo y en modo acumulación.
+
+**Nota cruzada posterior:** en [[2026-12-23-TradingLatino]] (directo del 22 de diciembre) el precio toca unos 49.500, dentro de la resistencia de 49.000-51.000 que proyectaba, y retrocede a 47.410. Merino mantiene el objetivo en 53.000-55.000.
