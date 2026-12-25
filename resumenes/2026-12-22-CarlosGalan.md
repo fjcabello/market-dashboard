@@ -1,0 +1,3 @@
+# 2026-12-22 — CarlosGalan
+
+**Clip corto sin contenido de mercado nuevo:** 27 líneas recortadas del debate de [[2026-12-20-CarlosGalan]], sin previsiones ni niveles. Unai Ansejo (Indexa Capital) cita el estudio **SPIVA** de S&P, que compara cada semestre los fondos de gestión activa con los indexados comparables, ya descontadas las comisiones: según el de mitad de **2026**, el **97,65%** de los fondos de renta variable global denominados en euros queda por debajo de su categoría de fondos indexados equivalente a **10 años**. Arranca diciendo "por debajo de su índice de referencia" y se corrige en el acto: la comparación es con los fondos indexados, no con el índice. Otro recorte del mismo debate, sobre los *closet indexers*, es [[2026-12-24-CarlosGalan]].

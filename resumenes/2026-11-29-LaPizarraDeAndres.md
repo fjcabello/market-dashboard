@@ -40,3 +40,5 @@
 **Nota cruzada (seguimiento):** en el repaso mensual de [[2026-12-01-LaPizarraDeAndres]] dice que Amper y OHLA "se han visto bastante beneficiadas" tras las elecciones y le "salvaron un poco el mes".
 
 **Nota cruzada (seguimiento):** en [[2026-12-03-LaPizarraDeAndres]] NagaCorp ha caído a 1,75 HKD (−21% en el mes; su posición, en −10/−11%) por un decreto chino contra el juego en el extranjero. Andrés la mantiene. También dice haber comprado Grifols en este vídeo, aunque aquí no aparece con nombre, y que cae ~10% tras destituir al consejero delegado.
+
+**Nota cruzada (seguimiento):** la entrevista al CEO de Nextil se retrasó al 23 de diciembre y se publicó en [[2026-12-24-LaPizarraDeAndres]], tras el anuncio de dos compras del 51%. Allí Andrés declara tener "más de siete cifras" invertidas en la compañía.

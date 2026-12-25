@@ -24,6 +24,6 @@
 
 **Contraste con datos:** `fred_data.csv` da Bitcoin en **45.490** el 22 de diciembre, por debajo de los 47.410 del directo (el CSV recoge un precio diario y no la hora del streaming). El oro está en **3.612** y el S&P 500 en **7.295**.
 
-**Nota cruzada:** confirma la proyección de [[2026-12-19-TradingLatino-kd6iHcPOVQQ]], donde Bitcoin estaba en 46.700 tras tocar 47.293 y con una compra llenada en 43.805. El clip [[2026-12-23-TradingLatino-kJYADl2KB9w]] recoge su reflexión sobre la responsabilidad del trader apalancado.
+**Nota cruzada:** confirma la proyección de [[2026-12-19-TradingLatino-kd6iHcPOVQQ]], donde Bitcoin estaba en 46.700 tras tocar 47.293 y con una compra llenada en 43.805. El clip [[2026-12-23-TradingLatino-kJYADl2KB9w]] recoge su reflexión sobre la responsabilidad del trader apalancado. En el directo siguiente, [[2026-12-24-TradingLatino]], da por cumplido el "te joden": el mínimo fue 46.133,67 y el precio rebotó.
 
 **Contraste con otros canales:** George Gammon ([[2026-12-22-GeorgeGammon]]) ve en la rebaja de Nvidia a AA- un 2008 2.0 y espera un mercado bajista, frente al largo de Merino en Nvidia. José Luis Cava ([[2026-12-23-JoseLuisCava]]) también ve el suelo de Bitcoin cerca, pero espera una base más abajo, en **38.500**, antes de subir a 64.450.

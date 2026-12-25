@@ -1,0 +1,3 @@
+# 2026-12-24 — TradingLatino (Ntq0pm_UGJQ)
+
+**Clip corto con poco contenido de mercado:** 15 líneas de Jaime Merino sobre cuándo vender Bitcoin en el gráfico semanal por encima de **90.000 dólares**. Aclara que no se vende solo por llegar al nivel: "se vende cuando tengas el patrón de salida", porque si llega a 90.000 "y le queda fuerza y dirección, tendencia, ¿por qué vas a vender?". Recuerda que ese nivel lo dio "hace como tres meses" y que en el semanal hay que volver a mirar la fuerza y la dirección al llegar. No da precio actual ni más niveles. Para el directo del mismo día, ver [[2026-12-24-TradingLatino]].
