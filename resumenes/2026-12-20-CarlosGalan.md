@@ -26,3 +26,5 @@
 **Conflicto de interés:** los dos invitados promocionan sus propias gestoras. Javier dice que el equipo de AZ Valor invierte "todo nuestro patrimonio" en sus fondos, y Unai que los socios de Indexa tienen "50 y pico millones" invertidos. Carlos Galán ha comparado Indexa con otros productos en [[2026-12-14-CarlosGalan]].
 
 **Nota cruzada:** el clip [[2026-12-21-CarlosGalan]] es un recorte de este debate (el dato de la riqueza de los españoles).
+
+**Nota cruzada (posterior):** [[2026-12-25-CarlosGalan]] y [[2026-12-25-CarlosGalan-0_-5eI92Fxs]] recortan el pasaje sobre cómo elegir gestor.

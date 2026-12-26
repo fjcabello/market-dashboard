@@ -26,3 +26,5 @@
 **Contraste con datos:** `fred_data.csv` da Bitcoin en **46.999** el 23 de diciembre y en **49.745** el 24, ya en la zona de 49.000 que apuntaba Merino (el CSV recoge un precio diario, no la hora del directo). El oro está en **3.619** el 23 y en **3.651** el 24. El CSV no incluye la plata.
 
 **Nota cruzada:** confirma el "te joden" a 46.000 de [[2026-12-23-TradingLatino]]. El clip [[2026-12-24-TradingLatino-Ntq0pm_UGJQ]] recoge su criterio para vender Bitcoin en semanal por encima de 90.000, que ya explicó en el directo del 23.
+
+**Nota cruzada (posterior):** los clips [[2026-12-26-TradingLatino]] (contra las dos flechas) y [[2026-12-26-TradingLatino-f4xZXy8MyN0]] (lateral de acumulación o distribución) retoman ideas de este directo sin aportar niveles nuevos.

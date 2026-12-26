@@ -1,0 +1,3 @@
+# 2026-12-26 — TradingLatino (f4xZXy8MyN0)
+
+**Clip corto sin contenido de mercado:** 12 líneas educativas de Jaime Merino sobre la tendencia lateral, sin activos ni niveles. Un lateral solo tiene dos opciones: **acumulación**, si se supone que después subirá, o **distribución**, si se supone que seguirá cayendo. Después se aplican las ondas de Elliott para determinar si la caída previa era una onda uno, una tres o el final de una cinco, "incluso con un fallo de quinta". No dice a qué gráfico se refiere. En [[2026-12-23-TradingLatino]] y [[2026-12-24-TradingLatino]] aplicaba este marco al lateral de **43.000-55.000** de Bitcoin en diario, que el 23 describía como acumulación de Wyckoff.
