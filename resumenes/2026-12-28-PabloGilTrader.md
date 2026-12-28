@@ -1,0 +1,3 @@
+# 2026-12-28 — PabloGilTrader
+
+**Clip corto sin contenido de mercado nuevo:** 15 líneas recortadas de la entrevista a **Héctor Chamizo** de [[2026-12-27-PabloGilTrader]], ya resumida allí. Es el pasaje en que Chamizo dice que en 2027 "va a haber sustos, va a haber alguna quiebra", porque cuando se suben tanto los tipos pasa lo que "vimos en 2023 con la banca regional", y que el crédito "está muy tensionado". La salida sería que la Fed vea la inflación en terrenos aceptables y, "sobre todo si el mercado laboral da pistas negativas", alivie la política monetaria: entonces entrarían más depósitos y dinero en el sistema, "probablemente explotando esto mucho más hacia arriba". Sin niveles ni activos concretos.

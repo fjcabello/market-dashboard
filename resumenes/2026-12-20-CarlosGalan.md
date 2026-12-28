@@ -28,3 +28,5 @@
 **Nota cruzada:** el clip [[2026-12-21-CarlosGalan]] es un recorte de este debate (el dato de la riqueza de los españoles).
 
 **Nota cruzada (posterior):** [[2026-12-25-CarlosGalan]] y [[2026-12-25-CarlosGalan-0_-5eI92Fxs]] recortan el pasaje sobre cómo elegir gestor, y [[2026-12-26-CarlosGalan]] el dato de los 16 de 408 fondos que repiten entre los mejores.
+
+**Nota cruzada (posterior, 2):** [[2026-12-27-CarlosGalan]] recorta el ejemplo de Buffett y el interés compuesto, [[2026-12-27-CarlosGalan-h9vwe6xk9NI]] el pasaje sobre 2027, invertir en máximos y el *market timing*, y [[2026-12-28-CarlosGalan]] la explicación de qué añade Indexa y su coste.

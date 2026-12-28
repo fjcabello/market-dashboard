@@ -1,0 +1,3 @@
+# 2026-12-27 — CarlosGalan
+
+**Clip corto sin contenido de mercado nuevo:** 18 líneas recortadas del debate entre gestión activa e indexada de [[2026-12-20-CarlosGalan]], ya resumido allí, sobre el interés compuesto. Es el ejemplo de **Javier** (AZ Valor): 1.000 dólares invertidos en el índice en **1964**, al inicio de la carrera de Buffett, serían unos **234.000**; con Buffett, "que ha tenido una rentabilidad del doble que el índice", serían **28 millones**. Él mismo reconoce que es "el caso más extremo", pero "sirve para visualmente entender la capacidad de las rentabilidades compuestas". El mismo dato aparece en [[2026-12-25-CarlosGalan]]. Conflicto de interés: AZ Valor es una gestora activa.

@@ -24,3 +24,5 @@
 **Nota cruzada:** continúa la hipótesis del evento "monumental" de [[2026-12-22-JoseLuisCava]] y el giro de la Fed antes del 22 de enero de [[2026-12-21-JoseLuisCava]]. En [[2026-12-17-JoseLuisCava]] el suelo de Bitcoin dependía de ese giro.
 
 **Contraste con otros canales:** Jaime Merino ([[2026-12-23-TradingLatino]]) ve Bitcoin en **47.410** y alcista ya, con el objetivo en **53.000-55.000**. Cava espera antes una base más abajo, en 38.500. Peter Schiff ([[2026-12-20-PeterSchiff]]) prevé que Bitcoin pierda los 40.000.
+
+**Nota cruzada (posterior):** en [[2026-12-28-JoseLuisCava]] Bitcoin aparece en **50.800** el 25 de diciembre, por encima de la base de 38.500 que esperaba aquí, y espera inyección de liquidez en el primer trimestre de 2027.

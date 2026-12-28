@@ -1,0 +1,3 @@
+# 2026-12-27 — JoseLuisCava
+
+**Clip corto sin contenido de mercado:** 10 líneas de frases sueltas, sin cifras ni niveles, en la línea del tráiler de [[2026-12-25-JoseLuisCava]]. Cava dice que "tendrán que inyectar liquidez": si la inflación "no es el problema", el problema es que "el mercado de crédito para la inteligencia artificial está seco". Lo tienen que solucionar porque EE. UU. está "en guerra económica con China" y la IA "juega un papel básico". El fragmento se corta ahí. Para el desarrollo con niveles (S&P 500, Bitcoin, petróleo) y la previsión de inyección de liquidez en el primer trimestre de 2027, ver [[2026-12-28-JoseLuisCava]].
