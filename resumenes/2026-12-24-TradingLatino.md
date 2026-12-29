@@ -28,3 +28,5 @@
 **Nota cruzada:** confirma el "te joden" a 46.000 de [[2026-12-23-TradingLatino]]. El clip [[2026-12-24-TradingLatino-Ntq0pm_UGJQ]] recoge su criterio para vender Bitcoin en semanal por encima de 90.000, que ya explicó en el directo del 23.
 
 **Nota cruzada (posterior):** los clips [[2026-12-26-TradingLatino]] (contra las dos flechas) y [[2026-12-26-TradingLatino-f4xZXy8MyN0]] (lateral de acumulación o distribución) retoman ideas de este directo sin aportar niveles nuevos.
+
+**Nota cruzada (posterior):** en el directo del 28 por la noche, [[2026-12-29-TradingLatino-CloL0XgpPqU]], Merino da por cumplida la zona de 49.000 "o más": Bitcoin tocó 50.709 en Binance y rebotó a la baja en la resistencia de 49.000-51.000. Mantiene el techo del lateral en 55.000, pero en diario espera caídas desde ahí hacia el 15 de enero.

@@ -1,0 +1,3 @@
+# 2026-12-29 — TradingLatino (S9TfXmYT0_g)
+
+**Clip corto sin contenido de mercado:** 11 líneas de Jaime Merino sobre la "vela de Dios", sin activos ni niveles. A las velas de los libros (máximo, apertura, cierre y mínimo) él les añade "el tiempo, el volumen que tiene esa vela, la especulación y la manipulación de esa velita". "Pero la de Dios es perfecta, ¿o no?" Cuando alguien le dice que ha salido la vela de Dios, "yo espero que no se refiera a esta cosa". En el directo del 28 por la noche, [[2026-12-29-TradingLatino-CloL0XgpPqU]], usa la misma expresión para avisar de que una ruptura de Bitcoin por encima de 50.000 sería un "te joden" antes de caer. Allí están los niveles de Bitcoin, Nasdaq, oro y AVAX.

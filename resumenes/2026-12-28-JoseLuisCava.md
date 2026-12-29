@@ -17,3 +17,5 @@
 **Tono:** bajista a corto y medio plazo: el rebote es solo posicionamiento y espera un desplome tras el OpEx de enero o febrero. Alcista en liquidez a partir del primer trimestre de 2027, cuando cree que los bancos centrales no tendrán más remedio que inyectarla. Tono conspirativo en la parte geopolítica.
 
 **Nota cruzada:** desarrolla las frases sueltas del tráiler de [[2026-12-25-JoseLuisCava]] (guerra económica con China, la IA como pieza clave, la inflación como "excusa"), y el clip [[2026-12-27-JoseLuisCava]] parece salir del mismo material. Matiza la idea del tráiler de que la Fed "quiere que caiga la bolsa": aquí sostiene que a nadie le interesa una recesión y que habrá inyección de liquidez en el primer trimestre. Bitcoin en 50.800 queda por encima de la base de 38.500 que esperaba en [[2026-12-23-JoseLuisCava]].
+
+**Nota cruzada (posterior):** [[2026-12-29-JoseLuisCava]] amplía la lectura de Cuba: la presenta como parte de una estrategia única de EE. UU. (Panamá, Venezuela, Cuba, Groenlandia e Irán) para contener a China, y cree que con México habrá acuerdo, no intervención.
