@@ -19,3 +19,5 @@
 **Nota cruzada:** desarrolla las frases sueltas del tráiler de [[2026-12-25-JoseLuisCava]] (guerra económica con China, la IA como pieza clave, la inflación como "excusa"), y el clip [[2026-12-27-JoseLuisCava]] parece salir del mismo material. Matiza la idea del tráiler de que la Fed "quiere que caiga la bolsa": aquí sostiene que a nadie le interesa una recesión y que habrá inyección de liquidez en el primer trimestre. Bitcoin en 50.800 queda por encima de la base de 38.500 que esperaba en [[2026-12-23-JoseLuisCava]].
 
 **Nota cruzada (posterior):** [[2026-12-29-JoseLuisCava]] amplía la lectura de Cuba: la presenta como parte de una estrategia única de EE. UU. (Panamá, Venezuela, Cuba, Groenlandia e Irán) para contener a China, y cree que con México habrá acuerdo, no intervención.
+
+**Nota cruzada (posterior):** en [[2026-12-30-JoseLuisCava]] retrasa como mínimo a la segunda semana de enero la posibilidad de una caída violenta, limita la caída hasta fin de año a 7.250 y, con el collar de JP Morgan que se renueva el 31 de diciembre, sitúa el S&P 500 al 31 de marzo entre un suelo de 7.025 y un techo de 7.650-7.800.
