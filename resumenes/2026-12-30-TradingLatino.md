@@ -24,4 +24,4 @@
 
 **Contraste con datos:** `fred_data.csv` da Bitcoin en **48.119** el 29 de diciembre, coherente con los 48.245 del directo, y en **48.965** el 28.
 
-**Nota cruzada:** continúa [[2026-12-29-TradingLatino-CloL0XgpPqU]], el directo del día anterior, del que sale también el clip [[2026-12-30-TradingLatino-fnBM3noAhwM]] sobre AVAX. Mark Moss defiende ese mismo día el apalancamiento con reservas para particulares ([[2026-12-29-MarkMoss]]), mientras que Merino lo desaconseja hasta tener libertad financiera.
+**Nota cruzada:** continúa [[2026-12-29-TradingLatino-CloL0XgpPqU]], el directo del día anterior, del que sale también el clip [[2026-12-30-TradingLatino-fnBM3noAhwM]] sobre AVAX. Mark Moss defiende ese mismo día el apalancamiento con reservas para particulares ([[2026-12-29-MarkMoss]]), mientras que Merino lo desaconseja hasta tener libertad financiera. De este directo salen los clips sin contenido de mercado [[2026-12-31-TradingLatino]] (la "monedita", trabajar frente a ganar dinero) y [[2026-12-31-TradingLatino-v2z2g7Iggk0]] (la educación y el desempleo).

@@ -25,4 +25,4 @@
 
 **Tono:** bajista a corto plazo (crédito, liquidez, concentración, "alguna quiebra" en 2027) y alcista a medio plazo por la liquidez que espera que acabe llegando; alcista a largo con el oro, el cobre y las bolsas baratas; menos alarmista que el mercado con Bitcoin y la cuántica.
 
-**Nota cruzada:** el clip [[2026-12-28-PabloGilTrader]] es un recorte de este vídeo (los "sustos" y la "alguna quiebra" de 2027).
+**Nota cruzada:** el clip [[2026-12-28-PabloGilTrader]] es un recorte de este vídeo (los "sustos" y la "alguna quiebra" de 2027), y también lo son [[2026-12-29-PabloGilTrader]] (el oro) y [[2026-12-30-PabloGilTrader]] (Bitcoin y la cuántica).
