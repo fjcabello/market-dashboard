@@ -1,0 +1,3 @@
+# 2027-01-01 — TradingLatino
+
+**Clip corto sin contenido de mercado:** 23 líneas recortadas del último directo del año de Jaime Merino, [[2026-12-30-TradingLatino]] (grabado el 29 de diciembre), donde está el análisis de Bitcoin. Sostiene que "la gente rica no viaja en primera clase": "si usted cree que es rico porque viaja en primera clase, usted es pobre", o "en la parte alta de la pobreza". Los ricos de verdad tienen "su avionzote de un millón y medio, los más pobres" y no pierden "3 horas" en aeropuertos. Mucha gente "cree que es de clase media y ni siquiera llega a pobre", y "necesitamos que alguien nos baje, nos aterrice". Sin activos ni niveles. Otros clips del mismo directo: [[2027-01-01-TradingLatino]] y [[2027-01-01-TradingLatino-43XDVAXwUuQ]].

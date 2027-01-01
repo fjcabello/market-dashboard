@@ -1,0 +1,3 @@
+# 2026-12-31 — JoseLuisCava
+
+**Clip corto sin contenido de mercado:** 14 líneas, un avance promocional sin desarrollo. Plantea como titular "Rompimos Bitcoin" para que empresas de IA como OpenAI y Anthropic demuestren la fuerza de sus modelos. Señala que fueron estas empresas, con "sus colegas" que tienen grandes participaciones en ellas o les venden computación, las que respaldaron "el mensaje regulatorio de la NSA". Se pregunta por qué las empresas de IA querrían regulación, "¿a quién beneficia esto?" y "¿cómo lo utilizamos para invertir?", pero el clip no responde. No explica a qué mensaje de la NSA se refiere. Sin activos ni niveles. Para su último vídeo con contenido de mercado, ver [[2026-12-30-JoseLuisCava]].
